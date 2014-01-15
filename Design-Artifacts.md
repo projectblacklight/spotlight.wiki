@@ -1,8 +1,8 @@
 [Original documents](https://github.com/sul-dlss/spotlight/releases)
 
+![screen shot 2014-01-15 at 8 27 28](https://f.cloud.github.com/assets/111218/1922109/8ff3ac56-7e02-11e3-86f1-9b391726136f.png)
 ![screen shot 2014-01-15 at 8 28 50](https://f.cloud.github.com/assets/111218/1922107/8fde9f50-7e02-11e3-92f4-782372c2482f.png)
 ![screen shot 2014-01-15 at 8 28 32](https://f.cloud.github.com/assets/111218/1922108/8fe1fc2c-7e02-11e3-9b85-d10e678d1c2a.png)
-![screen shot 2014-01-15 at 8 27 28](https://f.cloud.github.com/assets/111218/1922109/8ff3ac56-7e02-11e3-86f1-9b391726136f.png)
 
 ## Environmental Scan
 
