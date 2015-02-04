@@ -1,6 +1,6 @@
 The mockups below illustrate ideas for enhancing the design of Spotlight to provide a more "museum-like" or visually-oriented look and feel. We are implementing at least some of these ideas during our February, 2015 development sprints.
 
-### Site Masthead
+## Site Masthead
 
 A relatively simple way we might be able to give the Spotlight exhibit a more visual feel is simply using a background image, drawn from the exhibit collection, for the site masthead. Below are a couple of examples of how this might look:
 
