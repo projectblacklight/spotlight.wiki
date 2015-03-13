@@ -8,7 +8,7 @@ The item embed widget uses your Blacklight configuration to render items into yo
 
 ### oEmbed
 
-Spotlight uses [ruby-oembed](https://github.com/judofyr/ruby-oembed) to render the oEmbed widget. Out-of-the-box, the oembed gem configures [a large number of provides](https://github.com/judofyr/ruby-oembed/blob/master/lib/oembed/providers.rb), but you can easily customize this list in your application's initializers (e.g. in `config/initializers/oembed_providers.rb`).
+Spotlight uses [ruby-oembed](https://github.com/judofyr/ruby-oembed) to render the oEmbed widget. Out-of-the-box, the oembed gem configures [a large number of providers](https://github.com/judofyr/ruby-oembed/blob/master/lib/oembed/providers.rb), but you can easily customize this list in your application's initializers (e.g. in `config/initializers/oembed_providers.rb`).
 
 ## Adding new widgets
 
@@ -76,4 +76,4 @@ If you look at the class of `h2_block`, you'll see sir-trevor created a new clas
 
 ### Item based widgets
 
-Spotlight provides some building blocks for building widgets based on items in your collection. We've provided [Spotlight.Block.Resources](https://github.com/sul-dlss/spotlight/blob/master/app/assets/javascripts/spotlight/blocks/resources_block.js) and [SirTrevor.Blocks.SolrDocuments](https://github.com/sul-dlss/spotlight/blob/master/app/assets/javascripts/spotlight/blocks/solr_documents_block.js) as a framework for creating these widgets. You can see several variations of those base classes in the Spotlight blocks ([js](https://github.com/sul-dlss/spotlight/tree/master/app/assets/javascripts/spotlight/blocks) / [ruby](https://github.com/sul-dlss/spotlight/blob/master/app/models/sir_trevor_rails/blocks/))directories.
+Spotlight provides some building blocks for building widgets based on items in your collection. We've provided [Spotlight.Block.Resources](https://github.com/sul-dlss/spotlight/blob/master/app/assets/javascripts/spotlight/blocks/resources_block.js) and [SirTrevor.Blocks.SolrDocuments](https://github.com/sul-dlss/spotlight/blob/master/app/assets/javascripts/spotlight/blocks/solr_documents_block.js) as a framework for creating these widgets. You can see several variations of those base classes in the Spotlight blocks ([js](https://github.com/sul-dlss/spotlight/tree/master/app/assets/javascripts/spotlight/blocks) / [ruby](https://github.com/sul-dlss/spotlight/blob/master/app/models/sir_trevor_rails/blocks/)) directories.
