@@ -4,7 +4,11 @@ Spotlight uses the [sir-trevor](http://madebymany.github.io/sir-trevor-js/) fram
 
 ### Item Embed
 
+The item embed widget uses your Blacklight configuration to render items into your page. It expects the  `blacklight_config.view.embed.partials` configuration to list the partials that it should render. Out-of-the-box, Spotlight provides the same openseadragon viewer that it uses on the `catalog#show` page. As it uses the [Blacklight document rendering pipeline](https://github.com/projectblacklight/blacklight/wiki/Configuration---Results-View#partials-and-display_type_field), you can even customize the partials based on document type.
+
 ### oEmbed
+
+Spotlight uses [ruby-oembed](https://github.com/judofyr/ruby-oembed) to render the oEmbed widget. Out-of-the-box, the oembed gem configures [a large number of provides](https://github.com/judofyr/ruby-oembed/blob/master/lib/oembed/providers.rb), but you can easily customize this list in your application's initializers (e.g. in `config/initializers/oembed_providers.rb`).
 
 ## Adding new widgets
 
