@@ -13,4 +13,4 @@ Configuration
 
 Building an exhibit
 
-Examples and demos
+[[Examples and demos|Examples-and-demos]]
