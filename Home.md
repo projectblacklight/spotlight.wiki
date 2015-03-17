@@ -12,7 +12,7 @@ Spotlight is open source software that sits on top of a digital repository and e
 
 Spotlight is a plug-in for [Blacklight](https://github.com/projectblacklight/blacklight), an open source, Ruby on Rails Engine that provides a basic discovery interface for searching an Apache Solr index.
 
-To get a better idea of what Spotlight is, take a look at our demo videos, especially the [tour of a completed Spotlight exhibit](https://www.youtube.com/watch?v=_A7vTbbiF4g) and the walkthrough of [building an exhibit with Spotlight](https://www.youtube.com/watch?v=qPJtgajJ4ic). See the [Spotlight YouTube playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJdyzbZLzOrNxhsbexVySsQb) for more development videos.
+To get a better idea of what Spotlight is, take a look at our demo videos, especially the [tour of a completed Spotlight exhibit](https://www.youtube.com/watch?v=_A7vTbbiF4g) and the walkthrough of [building an exhibit with Spotlight](https://www.youtube.com/watch?v=qPJtgajJ4ic). See the [Spotlight YouTube playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJdyzbZLzOrNxhsbexVySsQb) for more demo videos.
 
 ### Why Spotlight?
 
