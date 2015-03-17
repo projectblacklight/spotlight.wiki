@@ -1,27 +1,13 @@
-[Original documents](https://github.com/sul-dlss/spotlight/releases)
+The initial design process for Spotlight was conducted by the [Digital Library Systems and Services group](http://library.stanford.edu/department/digital-library-systems-and-services-dlss) at Stanford University in the summer of 2013.  [Preliminary design documents](https://github.com/sul-dlss/spotlight/releases/tag/v0.0.0) were discussed with the community at the Hydra Partners meeting in September 2013 at State College, PA. Refined Spotlight design documents were more formally presented and discussed with the Hydra/Blacklight community at the January, 2014 Hydra Partners meeting in San Diego.
+
+Below are examples from the original Spotlight design documents. The [original design documents](https://github.com/sul-dlss/spotlight/releases) are available in their entirety as part of this repository. 
 
 ![screen shot 2014-01-15 at 8 27 28](https://f.cloud.github.com/assets/111218/1922109/8ff3ac56-7e02-11e3-86f1-9b391726136f.png)
 ![screen shot 2014-01-15 at 8 28 50](https://f.cloud.github.com/assets/111218/1922107/8fde9f50-7e02-11e3-92f4-782372c2482f.png)
 ![screen shot 2014-01-15 at 8 28 32](https://f.cloud.github.com/assets/111218/1922108/8fe1fc2c-7e02-11e3-9b85-d10e678d1c2a.png)
 
-## Environmental Scan
 
-SUL Exhibit Sites
-What did previous exhibits within SUL do? What were the common features that seemed to be desired?
-- Maps of Africa
-- Preventing Genocide
-- Cabinet of Wonders
-- Tel Aviv Collection
-- American Enlightenment
-
-External Exhibit-Like Sites
-Are there any exemplar online exhibit sites that provide good models for us? What are the typical features provided by good existing online exhibit sites?
-- LOC - Exploring the Early Americas
-- Omeka - Lincoln at 200
-- Villanova - Dime Novels
-- Getty Museum - Japan's Modern Divide • Museum of Modern Art - Applied Design • Google Art Project
-
-## Context
+## Context (Institutional Goals)
 
 ￼￼Stanford University Libraries
 - Raise awareness of and promote Stanford collections
@@ -31,24 +17,23 @@ Are there any exemplar online exhibit sites that provide good models for us? Wha
 SUL DLSS
 - Empower librarians, archivists, and other curators by providing a self-service tool for creating online exhibits
 - Clarify the SUL collection/exhibits space and the options for publicizing and providing access to collections
--Sunset legacy collection sites through migration and avoid future resource investment in legacy sites
+- Sunset legacy collection sites through migration and avoid future resource investment in legacy sites
 - Integrate exhibit content with SDR metadata and services
 - Enhance the Blacklight ecosystem with new capabilities that will attract more BL adopters and contributors
 - Actively contribute to the OSS/library community
 - Demonstrate ability to design and produce high-quality, useful digital library products
 
-# Features
+## Feature Priority List
 
-## End-User
-
-Which end-user features to focus on?
+### End-User
 ￼
 Must Have
 - Social bookmarking/sharing links to exhibit
 - RSS feed for exhibit updates
 - Easy navigation to different exhibit sections/topic areas
 - Space for branding of donors
-- About pages - exhibit information, related resources, publicity • Item call numbers
+- About pages - exhibit information, related resources, publicity
+- Item call numbers
 - Link item to SearchWorks and/or PURL record
 - Link to source collection(s) of exhibit in SearchWorks
 - Pre-formatted citations
@@ -86,7 +71,7 @@ Nice to Have
 - User-generated slideshow
 - Embed code - enable embedding item content as an iframe in other sites
 
-## Curator
+### Curator
 Must Have
 - Exhibit settings: title, description, creator(s), etc.
 - Appearance: select from multiple visual themes
