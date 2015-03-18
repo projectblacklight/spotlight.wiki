@@ -65,13 +65,12 @@ Spotlight::Engine.config.solr_fields.text_suffix = "_tesim".freeze # text, store
 
 ## On-demand resource indexing
 
-Another support resource configuration allows the curator to select resources within the exhibit. To configure this user experience, you need to write some basic Ruby code. First, you need a model that can convert a `Spotlight::Resource` into a Solr hash, e.g.
+Another supported resource configuration allows the curator to select resources within the exhibit. To configure this user experience, you need to write some basic Ruby code. First, you need a model that can convert a `Spotlight::Resource` into a Solr hash, e.g.
 
 ```ruby
 class MyApplicationCustomResource < Spotlight::Resource
-    def to_solr
-      super.merge({ some: :values })
-    end
+  def to_solr
+    super.merge({ some: :values })
   end
 end
 ```
