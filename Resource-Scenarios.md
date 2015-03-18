@@ -35,7 +35,7 @@ These fields will be automatically added as metadata fields on the search result
     ]
 ```
 
-### Uploading resources
+### Limiting file extensions for uploaded resources
 
 ```ruby
     # The allowed file extensions for uploading non-repository items.
