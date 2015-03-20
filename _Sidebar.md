@@ -7,6 +7,7 @@ Design documents
 Installation
 
 Configuration
+- [[Blacklight|Blacklight]]
 - [[Page widgets|Page-widgets]]
 - [[Resource scenarios|Resource-Scenarios]]
 - [[Case study|Case-Study:-exhibits.stanford.edu]]
