@@ -27,3 +27,5 @@ Spotlight::ImageDerivatives.spotlight_image_derivatives << {
 ```
 
 When non-repository items are uploaded they will get this new (150x150 pixel square crop) derivative created and indexed into solr.  You could then configure this new version to be the thumbnail used around the Blacklight UI by adding `config.index.thumbnail_field = :my_local_version_solr_field_ssm` to your Blacklight configuration.
+
+Anything in the lambda will be applied as a [CarrierWave version](https://github.com/carrierwaveuploader/carrierwave#adding-versions). You can read more about how to process different versions on their [GitHub](https://github.com/carrierwaveuploader/carrierwave).
