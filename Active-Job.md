@@ -1,0 +1,3 @@
+Spotlight requires Rails 4.2.0 or greater to take advantage of Active Job. Multi non-repository item upload via CSV and solr-document re-indexing is an example of where, if configured, the task will be handled in a background job rather than requiring the user to wait until all the images are downloaded and documents are indexed to move on.
+
+See the [Active Job documentation](http://edgeguides.rubyonrails.org/active_job_basics.html) to learn more about configuring a queueing backend.
