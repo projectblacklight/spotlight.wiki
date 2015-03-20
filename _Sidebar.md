@@ -10,6 +10,7 @@ Configuration
 - [[Blacklight|Blacklight]]
 - [[Page widgets|Page-widgets]]
 - [[Resource scenarios|Resource-Scenarios]]
+- [[Image versions|Image-Versions]]
 - [[Case study|Case-Study:-exhibits.stanford.edu]]
 
 Building an exhibit
