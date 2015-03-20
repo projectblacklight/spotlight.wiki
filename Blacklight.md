@@ -1,4 +1,4 @@
-Spotlight uses your application's Blacklight configuration to provide default values for an exhibit. The Blacklight configuration options are documented on the [Blacklight wiki](https://github.com/projectblacklight/blacklight/wiki#blacklight-configuration).
+Spotlight uses your application's Blacklight configuration to provide default values for an exhibit.  Each exhibit gets its own copy of the Blacklight configuration that it can modify (through the administrative interface) that does not affect the Application's base or any other exhibit's configuration. The Blacklight configuration options are documented on the [Blacklight wiki](https://github.com/projectblacklight/blacklight/wiki#blacklight-configuration).
 
 ## Discovery experience
 
