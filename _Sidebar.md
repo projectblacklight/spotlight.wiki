@@ -11,7 +11,7 @@ Configuration
 - [[Page widgets|Page-widgets]]
 - [[Resource scenarios|Resource-Scenarios]]
 - [[Image versions|Image-Versions]]
-- [[Queueing backends|Active-Job]]
+- [[Queueing backends|Queueing-backends]]
 - [[Case study|Case-Study:-exhibits.stanford.edu]]
 
 Building an exhibit
