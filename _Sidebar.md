@@ -12,7 +12,10 @@ Configuration
 - [[Resource scenarios|Resource-Scenarios]]
 - [[Image versions|Image-Versions]]
 - [[Queueing backends|Queueing-backends]]
-- [[Case study|Case-Study:-exhibits.stanford.edu]]
+
+Case studies
+- [[exhibits.stanford.edu|Case-Study:-exhibits.stanford.edu]]
+- [[basic digital archive site|Case-Study:-basic-digital-archive]]
 
 Building an exhibit
 - Quickstart guide
