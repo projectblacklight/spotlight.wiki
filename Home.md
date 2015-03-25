@@ -14,6 +14,8 @@ Spotlight is a plug-in for [Blacklight](https://github.com/projectblacklight/bla
 
 To get a better idea of what Spotlight is, take a look at our demo videos, especially the [tour of a completed Spotlight exhibit](https://www.youtube.com/watch?v=_A7vTbbiF4g) and the walkthrough of [building an exhibit with Spotlight](https://www.youtube.com/watch?v=qPJtgajJ4ic). See the [Spotlight YouTube playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJdyzbZLzOrNxhsbexVySsQb) for more demo videos.
 
+![spotlight-stack-diagram](https://cloud.githubusercontent.com/assets/96776/6835506/729b07b6-d2f8-11e4-9482-3120f96b3206.png)
+
 ### Why Spotlight?
 
 Like many institutions, at [Stanford Libraries](http://library.stanford.edu/) we have a wide range of great digital collections and a range of ways we can publicize and/or make those collections accessible to people. Like most institutions we have a general website, in our case the Stanford Libraries website, that among other features enables our librarians and curators to create their own blog posts, news articles, and other simple pages. These simple pages are quick and easy to produce, but they provide only a limited sense of the richness or character of the associated collection, and no direct access to the objects in the collection.
