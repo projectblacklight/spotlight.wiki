@@ -133,3 +133,5 @@ end
 <% end if can? :manage, MyApplicationCustomResource %>
 ```
 
+## Working with an existing index (e.g. from sufia)
+
