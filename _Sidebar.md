@@ -19,7 +19,7 @@ Case studies
 
 Building an exhibit
 - Quickstart guide
-- Administrative settings
+- [[Administrative settings|Administrative-settings]]
 - Adding and managing items
 - Creating feature pages
 - Creating about pages
