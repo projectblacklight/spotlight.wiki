@@ -4,7 +4,7 @@ Design documents
 - [[Initial design|Design:-Initial-Design]]
 - [[Enhanced visual design|Design:-Enhanced-Visual-Design]]
 
-Installation
+[[Installation|Installation]]
 
 Configuration
 - [[Blacklight|Blacklight]]
