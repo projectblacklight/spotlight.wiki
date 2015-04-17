@@ -1,9 +1,5 @@
 [Home](https://github.com/sul-dlss/spotlight/wiki)
 
-Design documents
-- [[Initial design|Design:-Initial-Design]]
-- [[Enhanced visual design|Design:-Enhanced-Visual-Design]]
-
 [[Installation|Installation]]
 
 Configuration
@@ -15,7 +11,7 @@ Configuration
 
 Case studies
 - [[exhibits.stanford.edu|Case-Study:-exhibits.stanford.edu]]
-- [[basic digital archive site|Case-Study:-basic-digital-archive]]
+- [[Basic digital archive site|Case-Study:-basic-digital-archive]]
 
 Building an exhibit
 - Quickstart guide
