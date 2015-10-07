@@ -37,15 +37,15 @@ The spotlight:server rake task will build a Spotlight-based application, start S
 $ rake spotlight:server
 ```
 
-Spotlight is now running at http://localhost:3000 .
+Spotlight is now running at [[http://localhost:3000|http://localhost:3000]].
 
-engine_cart builds the testing rails app at spec/internal by default.
+[engine_cart](https://github.com/cbeer/engine_cart) builds the testing rails app at spec/internal by default.
 
-Solr will run at http://localhost:8983/solr/blacklight-core by default.
+Solr will run at [[http://localhost:8983/solr/blacklight-core|http://localhost:8983/solr/blacklight-core]] by default.
 
 If you wish to work with the testing rails app independently of Solr, see below.
 
-### To restart the test app (and Solr) in a pristine state:
+#### To restart the test app (and Solr) in a pristine state:
 
 ```
 $ rake jetty:stop
@@ -102,17 +102,19 @@ And then you can start the rails testing app (from spec/internal):
 $ rails s
 ```
 
-Spotlight is now running at http://localhost:3000 .
+Spotlight is now running at [[http://localhost:3000|http://localhost:3000]].
 
 Note that the testing app is expecting Solr to be running.
 
 You can change the testing app's location - refer to the [engine_cart](https://github.com/cbeer/engine_cart) documentation.
 
+#### Spotlight Fixtures
 You may want to add the spotlight fixtures to Solr (from spec/internal):
 ```
 $ rake spotlight_test:solr:seed
 ```
 
+#### Clean Out Testing Rails Application
 To clean out the testing app: (from top level directory)
 ```
 $ rake engine_cart:generate
