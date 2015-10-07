@@ -54,7 +54,7 @@ $ rake spotlight:server
 
 ## Gotcha
 
-Sometimes Solr doesn't shut down properly.  You can check by seeing if jetty is running:
+Sometimes jetty doesn't shut down properly.  You can check by seeing if jetty is running:
 ```
 $ ps -eaf | grep jetty
 ```
@@ -123,7 +123,7 @@ $ rake engine_cart:generate
 
 ## Running the tests
 
-The ci rake task will build a Spotlight-based application and start Solr, run the tests, and then shut down Solr when the tests are finished. Solr should not be running already when you run the tests.
+The ci rake task will build a Spotlight-based application, start Solr, run the tests, and then shut down Solr when the tests are finished. Solr should not be running already when you run the tests.
 
 ```
 $ rake jetty:stop
