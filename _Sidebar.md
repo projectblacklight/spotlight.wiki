@@ -22,3 +22,7 @@ Building an exhibit
 - Creating browse categories
 
 [[Examples and demos|Examples-and-demos]]
+
+Development
+- [[Contributing to Spotlight|Contributing-to-Spotlight]]
+- [[Testing|Testing]]
