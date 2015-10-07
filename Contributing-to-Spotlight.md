@@ -1,6 +1,6 @@
 # Contributing to Spotlight
 
-Spotlight is a Rails engine and needs to be used in the context of a Rails application. We use [engine_cart]|(https://github.com/cbeer/engine_cart) to create an internal test application.
+Spotlight is a Rails engine and needs to be used in the context of a Rails application. We use [engine_cart|(https://github.com/cbeer/engine_cart)] to create an internal test application.
 
 Spotlight uses Solr as part of its integration tests. We use [jettywrapper]|(https://github.com/projecthydra/jettywrapper) to manage the Solr instance used for development and test. We use a [jetty instance preloaded with Solr]|(https://github.com/projectblacklight/blacklight-jetty/releases) maintained by [projectblacklight]|(https://github.com/projectblacklight).
 
