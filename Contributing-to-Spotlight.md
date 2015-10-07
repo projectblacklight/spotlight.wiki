@@ -10,7 +10,7 @@ Our rake ci and rake spotlight:server tasks use engine_cart and Solr automatical
 
 1. Ruby (2.2.0 or greater)
 2. Java (7 or greater) *for Solr*
-3. ImageMagick (http://www.imagemagick.org/script/index.php) due to [carrierwave]|(https://github.com/carrierwaveuploader/carrierwave#adding-versions)
+3. ImageMagick (http://www.imagemagick.org/script/index.php) due to [carrierwave](https://github.com/carrierwaveuploader/carrierwave#adding-versions)
 4. PhantomJS (https://github.com/teampoltergeist/poltergeist#installing-phantomjs) - for testing javascript
 
 ## One time setup
@@ -33,8 +33,7 @@ You *may* need to do the following:
 ## Running the test app 
 
 The spotlight:server rake task will build a Spotlight-based application, start Solr, and run the built-in rails server.
-
-```console
+```
 $ rake spotlight:server
 ```
 
