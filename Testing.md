@@ -20,7 +20,11 @@ If there is a jetty process running, you can stop it (from the top directory of 
 ```
 $ rake jetty:stop
 ```
+If you work on other projects that also use jetty, you may find yourself with a jetty process from another app running, which can cause all sorts of oddities (since it might have incompatible data and give you odd behavior instead of a straight up exception).  If you don't know which particular jetty is running, you can use the nuclear option and kill them all:
 
+```
+$ pkill -f jetty
+```
 ## Run all the tests:
 
 The ci rake task will build a Spotlight-based application, start Solr, run the tests, and then shut down Solr when the tests are finished. Solr should not be running already when you run the tests.
