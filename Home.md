@@ -31,3 +31,7 @@ Spotlight was designed and developed primarily by the [Digital Library Systems a
 The first phase of development on Spotlight took place in the winter and spring of 2014; the first [production exhibit](https://exhibits.stanford.edu/maps-of-africa/default-exhibit) built with Spotlight launched in June, 2014. You can read more about that in the [launch announcement](http://library.stanford.edu/blogs/digital-library-blog/2014/06/stanford-university-libraries-completes-first-phase-development).
 
 ![Maps of Africa Spotlight exhibit](https://cloud.githubusercontent.com/assets/101482/6693524/d8c43fbc-cc90-11e4-99e4-219c727e68af.png)
+
+A subsequent series of development sprints at Stanford during the winter of 2015 focused on a range of improvements, including extending the variety and flexibility of the widgets used to compose pages, support for importing non-repository items into an exhibit, and enhancing the visual attractiveness of Spotlight-built exhibits. Stanford now has several [Spotlight exhibits in production](https://exhibits.stanford.edu).
+
+![The Bob Fitch Photography Archive Spotlight exhibit](https://cloud.githubusercontent.com/assets/101482/10526174/1b057c5c-733e-11e5-9a58-20ca85f73437.png)
