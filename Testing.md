@@ -77,10 +77,10 @@ Create a .rspec file in the top directory of the project with this:
 ```
 
 This tells rspec to only run tests with the js tag.
+Run the tests, per usual: `$ rake`
 
 ## Run only Rubocop without tests
 ```
 bundle exec rake rubocop
 ```
 
-Run the tests, per usual: `$ rake`
