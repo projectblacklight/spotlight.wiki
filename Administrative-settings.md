@@ -1,10 +1,10 @@
-<img align="right" alt="Administration main menu options" src="https://cloud.githubusercontent.com/assets/101482/6902097/8779e1b2-d6c6-11e4-9d53-90014535783f.png">
+<img width="169" alt="Configuration main menu options" src="https://cloud.githubusercontent.com/assets/111218/11411971/a0c246aa-938b-11e5-8747-656b779b8016.png">
 
-The Administration section of your exhibit consists of several pages where you manage the most important aspects of the exhibit site, including the exhibit title, subtitle, appearance, and the team of users authorized to help build it. To configure administration settings for an exhibit, you must be logged in as a user with admin privileges.
+The Configuration section of your exhibit consists of several pages where you manage the most important aspects of the exhibit site, including the exhibit title, subtitle, appearance, and the team of users authorized to help build it. To configure settings for an exhibit, you must be logged in as a user with admin privileges.
 
-## Settings
+## General
 
-The Settings page is divided into several tabs.
+The General Settings page is divided into several tabs.
 
 ### Basic settings
 
@@ -116,3 +116,7 @@ Spotlight exhibits can be built by a team of curators. The "Users" page enables 
 4. Click **Save changes**. The new user will now be authorized to sign in to your exhibit.
 
 A user with the role of "Admin" can edit an existing user to update that user's role or to remove that user from the exhibit team. To edit an existing user, click the pencil icon under "Actions."
+
+## Metadata
+
+## Search
