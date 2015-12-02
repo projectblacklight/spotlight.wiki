@@ -112,3 +112,32 @@ A user with the role of "Admin" can edit an existing user to update that user's 
 ## Metadata
 
 ## Search
+
+The Search settings determine how several search-related controls are presented to end-users.
+
+### Options
+
+The **Display search box** option enables you to control whether your exhibit uses the default behavior of displaying a search box in the exhibit site menu bar.
+
+You might choose to turn off the **Display search box** option if your exhibit has very few items (i.e., search is of limited utility to your users) or if you want to offer a simpler or more directed exhibit experience to your users.
+
+If you choose to turn off the **Display search box** option you can still include browse categories (named saved searches) in your exhibit, but if you want to save a search that is constructed using search terms, you will need to turn the **Display search box** option on temporarily so that you can access the search box to perform searches that you can then save to create new browse categories.
+
+#### Field-based search
+
+If your exhibit site displays a search box, you can give end-users the additional option of restricting a free-text search request to a specific metadata field. By default, all metadata fields are included when a user submits a search request. If you check one or more metadata fields in the **Field-based search** section, those fields will be add to a dropdown menu in the search box. When a user selects one of these fields when submitting a search request, only records with matches in the selected field will be included in the search results.
+
+### Facets
+
+By default, a sidebar containing search facets is displayed on the homepage and search result pages of your exhibit website. The Facets tab enables you to control which facets to display in the sidebar, the order in which they are shown, and the labels that are used for each. Uncheck a facet to hide it from the sidebar, click a facet field name to edit its display label, and drag and drop facets to change their order in the sidebar.
+
+To hide the facet sidebar from the homepage, edit the homepage, select the Options tab, and uncheck the **Show sidebar** option. Click **Save changes** to save the update and leave edit mode.
+
+### Results
+
+The Results tab enables you to control several aspects of the search results page. Use the **Result page types** checkboxes to control which types of search result pages are available to end-users when viewing search results. Use the **Default per page** radio buttons to select how many items are shown by default on result pages. 
+
+#### Sort fields
+
+The Sort fields section of the Results tab shows a list of metadata fields that are available to end-users for sorting search result items. You can uncheck fields to hide them from the sort dropdown menu, click a field title to change its display label, and drag and drop fields to change their order in the menu.
+
