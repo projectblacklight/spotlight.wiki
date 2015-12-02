@@ -48,14 +48,6 @@ The **Delete this exhibit** action in this tab removes the entire exhibit. Befor
 
 The Appearance settings enable you to define the general look of your exhibit.
 
-### Exhibit style
-
-The **Searchable (offer searchbox and facet sidebar)** option enables you to control whether your exhibit uses the default behavior of displaying a search box and facet sidebar, or hides the search box and facet sidebar.
-
-You might choose to turn off the **Searchable** option if your exhibit has very few items (i.e., search is of limited utility to your users) or if you want to offer a simpler or more directed exhibit experience to your users.
-
-If you choose to turn off the **Searchable** option you can still include browse categories (named saved searches) in your exhibit, but in most cases you will need to turn the **Searchable** option on temporarily so that you can access the search box and facets to perform searches that you can then save to create new browse categories.
-
 ### Site masthead
 
 An image-based site masthead can strengthen the visual identity of your exhibit and help distinguish it from other exhibits. To add an image that will be used as a background image in the exhibit site masthead:
