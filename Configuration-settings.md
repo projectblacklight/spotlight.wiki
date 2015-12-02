@@ -90,14 +90,6 @@ The Home link is always the first item in the main menu. However, you can change
 
 Click **Save changes** to save changes you make to the menu item labels, display order, or visibility status.
 
-
-### Search results
-
-Search result pages are displayed in response to a search performed by the user or when the user selects a browse category. By default, all result page types (different page layouts of the result items) are available to the user. However, you can hide one or more page types by deselecting the checkbox associated with a page type. You might, for example, want to hide all result page types except "Gallery" to emphasize the visual aspect of your exhibit.
-
-By default, 10 items are displayed on each page of the search results. To show more items per page by default (the user can always select a different option from the results page), choose one of the other **Default results per page** options.
-
-
 ## Users
 
 Spotlight exhibits can be built by a team of curators. The "Users" page enables you to add additional users that can manage and/or help curate the exhibit.
@@ -135,9 +127,12 @@ To hide the facet sidebar from the homepage, edit the homepage, select the Optio
 
 ### Results
 
-The Results tab enables you to control several aspects of the search results page. Use the **Result page types** checkboxes to control which types of search result pages are available to end-users when viewing search results. Use the **Default per page** radio buttons to select how many items are shown by default on result pages. 
+Search result pages are displayed in response to a search performed by the user or when the user selects a browse category. The Results tab enables you to control several aspects of the search results pages. 
+
+By default, all result page types (different page layouts of the result items) are available to the user. However, you can hide one or more page types by deselecting the **Result page types** checkbox associated with a page type. You might, for example, want to hide all result page types except "Gallery" to emphasize the visual aspect of your exhibit. 
+
+By default, 10 items are displayed on each page of the search results. To show more items per page by default (the user can always select a different option from the results page), choose one of the other **Default per page** options.
 
 #### Sort fields
 
 The Sort fields section of the Results tab shows a list of metadata fields that are available to end-users for sorting search result items. You can uncheck fields to hide them from the sort dropdown menu, click a field title to change its display label, and drag and drop fields to change their order in the menu.
-
