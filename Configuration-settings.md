@@ -55,7 +55,7 @@ An image-based site masthead can strengthen the visual identity of your exhibit 
 1. Select an option in the "Image source" section to either upload an image or select an image from the exhibit. The image will be displayed in the "Cropped image" section (depending on the size of the image, it might take a few moments for it to be displayed).
 2. A rectangular cropping box is displayed over the image. You can move and adjust the size of the cropping box to select a slice of the image to use as the masthead's background image. The proportions of the cropping box are fixed so as you adjust one side of the box, the size of the other side will also change.
 3. Check **Show background image in masthead**.
-4. Click **Save** to save the cropped image and display it as the background image of the site masthead.
+4. Click **Save changes** to save the cropped image and display it as the background image of the site masthead.
 
 You can replace the site masthead image at any time by repeating the steps above. You can choose not to show a background image in the site masthead by unchecking **Show background image in masthead**.
 
@@ -69,7 +69,7 @@ To create a site thumbnail:
 
 1. Select an option in the "Image source" section to either upload an image or select an image from the exhibit. The image will be displayed in the "Cropped image" section (depending on the size of the image, it might take a few moments for it to be displayed).
 2. A rectangular cropping box is displayed over the image. You can move and adjust the size of the cropping box to select a slice of the image to use as the masthead's background image. The proportions of the cropping box are fixed so as you adjust one side of the box, the size of the other side will also change.
-4. Click **Save** to save the cropped thumbnail image.
+4. Click **Save changes** to save the cropped thumbnail image.
 
 You can replace the site thumbnail image at any time by repeating the steps above.
 
@@ -102,6 +102,18 @@ Spotlight exhibits can be built by a team of curators. The "Users" page enables 
 A user with the role of "Admin" can edit an existing user to update that user's role or to remove that user from the exhibit team. To edit an existing user, click the pencil icon under "Actions."
 
 ## Metadata
+
+As an exhibit site administrator, you can control which metadata fields are displayed on several types of exhibit pages and you can create additional metadata fields to supplement those that are associated with the items ingested into your exhibit.
+
+### Display and order metadata fields
+
+This section of the **Metadata** page shows the set of metadata fields that are associated with the items ingested into your exhibit. Also shown are columns for the Item Details page and each type of search result page available in your exhibit. To hide a metadata field from one of the listed pages, deselect the appropriate checkbox. You can also click a metadata field name to change its display label and drag and drop fields to specify the order in which they are displayed.
+
+### Exhibit-specific fields
+
+You can create additional, exhibit-specific metadata fields to be associated with the items in your exhibit. These exhibit-specific fields can be populated by the exhibit curators by editing the Item Details page for an item. After an exhibit-specific field is created, it can be managed (e.g., displayed or hidden on pages as described above, its display label changed) in the same way as other metadata fields.
+
+To create an exhibit-specific metadata field, click **Add new field.** On the Add Exhibit-Specific Field page, enter a label for the new field. You can optionally add a short description of the field, which is displayed next to the field on the Item Details page in edit mode to help curators understand the purpose of the field. By default, new exhibit-specific fields are free text fields, but you can change the **Type** to "Controlled vocabulary" to enable curators to see a dropdown menu of previous values entered for this field when editing a item record.
 
 ## Search
 
