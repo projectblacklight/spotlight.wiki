@@ -1,5 +1,13 @@
 Spotlight uses your application's base Blacklight configuration to provide default values for an exhibit.  Each exhibit gets its own copy of the base Blacklight configuration that it can modify (through the administrative interface) that does not affect the application's base (or any other exhibit's) configuration. The Blacklight configuration options are documented on the [Blacklight wiki](https://github.com/projectblacklight/blacklight/wiki#blacklight-configuration).
 
+Spotlight requires a field to sort by last updated time. You can specify this in `blacklight_config.index.timestamp_field`. If you don't provide one, Spotlight will default to `timestamp`.
+
+Spotlight also uses a field to mark records public. `Spotlight::SolrDocument.visibility_field(exhibit)` is the default.
+
+Spotlight uses the hash provided by `Spotlight::Exhibit.solr_data` as filters to determine which objects show in the current exhibit.
+
+Spotlight stores tags in the field `Spotlight::SolrDocument.solr_field_for_tagger(tagger)`
+
 ## Discovery experience
 
 Blacklight provides extensive configuration options, available in your application's `CatalogController`. Spotlight uses the Blacklight configuration to provide the curator with a set of options that can be selected on an exhibit-specific bases.
