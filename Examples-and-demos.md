@@ -1,6 +1,6 @@
 ### Spotlight exhibit websites
 
-- [Maps of Africa](https://exhibits.stanford.edu/maps-of-africa/default-exhibit) (Stanford University Libraries)
+- [Maps of Africa](https://exhibits.stanford.edu/maps-of-africa) (Stanford University Libraries)
 
 ### Demo videos
 
