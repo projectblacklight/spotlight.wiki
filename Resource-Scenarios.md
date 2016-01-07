@@ -1,10 +1,17 @@
+# Adding items to an exhibit
+![screen shot 2016-01-06 at 3 18 32 pm](https://cloud.githubusercontent.com/assets/111218/12157749/dd7b6414-b488-11e5-8bd3-9acd55162263.png)
+
+## Indexing existing items
+
+![screen shot 2016-01-06 at 3 18 46 pm](https://cloud.githubusercontent.com/assets/111218/12157748/dd7b5d7a-b488-11e5-8c6a-99912e5ae3c0.png)
+
 ## Uploaded resources
 
 Spotlight allows curators to create new exhibit-specific objects with an image, title, and basic descriptive metadata. This configuration allows implementors to use Spotlight without existing data or needing to wire in external indexing processes, and allows curators to build out simple exhibits out-of-the-box.
 
 At this time, uploaded resources must be images (#1071) and are limited to single-image items (#851).
 
-![screen shot 2015-03-16 at 3 26 25 pm](https://cloud.githubusercontent.com/assets/111218/6677848/0b33e448-cbf1-11e4-9cc9-f463f811e580.png)
+![screen shot 2015-03-16 at 3 26 25 pm](https://cloud.githubusercontent.com/assets/111218/12157750/dd7b9e3e-b488-11e5-95a4-46157e3cc3ce.png)
 
 
 ### Exhibit-specific metadata fields
@@ -17,6 +24,9 @@ These fields can be populated on any resource, including manually uploaded resou
 
 ![screen shot 2015-03-16 at 3 26 55 pm](https://cloud.githubusercontent.com/assets/111218/6677863/1ef83128-cbf1-11e4-801e-78580ed5758e.png)
 
+## Creating multiple items from a spreadsheet
+
+![screen shot 2016-01-06 at 3 18 54 pm](https://cloud.githubusercontent.com/assets/111218/12157751/dd7c3114-b488-11e5-95ce-34beb97f70dc.png)
 
 ### Configuring uploaded metadata
 
@@ -134,4 +144,3 @@ end
 ```
 
 ## Working with an existing index (e.g. from sufia)
-
