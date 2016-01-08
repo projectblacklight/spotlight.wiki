@@ -18,11 +18,11 @@ At this time, uploaded resources must be images (#1071) and are limited to singl
 
 Curators can add exhibit-specific metadata fields from the `Curation > Metadata` page. 
 
-![screen shot 2015-03-16 at 3 26 40 pm](https://cloud.githubusercontent.com/assets/111218/6677853/1313e1b8-cbf1-11e4-955a-2e4a9d8ee070.png)
+![screen shot 2015-03-16 at 3 26 40 pm](https://cloud.githubusercontent.com/assets/111218/12202060/929681b8-b5dc-11e5-9116-8b8cfc8b3f3f.png)
 
 These fields can be populated on any resource, including manually uploaded resources.
 
-![screen shot 2015-03-16 at 3 26 55 pm](https://cloud.githubusercontent.com/assets/111218/6677863/1ef83128-cbf1-11e4-801e-78580ed5758e.png)
+![screen shot 2015-03-16 at 3 26 55 pm](https://cloud.githubusercontent.com/assets/111218/12202079/b43d6b74-b5dc-11e5-8f4b-05b6f1ffcdc7.png)
 
 ## Creating multiple items from a spreadsheet
 
