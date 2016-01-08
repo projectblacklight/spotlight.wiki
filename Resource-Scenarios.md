@@ -1,9 +1,22 @@
 # Adding items to an exhibit
+
+Curators can add items to an exhibit from the `Curation > Items` page:
+
 ![screen shot 2016-01-06 at 3 18 32 pm](https://cloud.githubusercontent.com/assets/111218/12157749/dd7b6414-b488-11e5-8bd3-9acd55162263.png)
+
+The exhibit administrator can configure the available options.
 
 ## Indexing existing items
 
 ![screen shot 2016-01-06 at 3 18 46 pm](https://cloud.githubusercontent.com/assets/111218/12157748/dd7b5d7a-b488-11e5-8c6a-99912e5ae3c0.png)
+
+Items can be imported from external systems. Community-contributed gems provide prebuilt importing from common data sources:
+
+- https://github.com/sul-dlss/spotlight-iiif-resources
+- https://github.com/sul-dlss/spotlight-dor-resources
+- https://github.com/jkeck/spotlight-flickr-resources
+- https://github.com/cbeer/spotlight-atom
+- https://github.com/cbeer/spotlight-import-internet_archive
 
 ## Uploaded resources
 
@@ -12,7 +25,6 @@ Spotlight allows curators to create new exhibit-specific objects with an image, 
 At this time, uploaded resources must be images (#1071) and are limited to single-image items (#851).
 
 ![screen shot 2015-03-16 at 3 26 25 pm](https://cloud.githubusercontent.com/assets/111218/12157750/dd7b9e3e-b488-11e5-95a4-46157e3cc3ce.png)
-
 
 ### Exhibit-specific metadata fields
 
@@ -91,10 +103,13 @@ Spotlight::Resource provides your model with several attributes:
 - `#data`, a serialized hash that your application can put arbitrary data into
 - `#to_solr`, a starter Solr document hash containing some common metadata
 
-You can add a button to the `Curation > Items` page by adding a partial that renders your button to the `Spotlight::Engine` configuration (in e.g. an initializer):
+You can add a tab to the `Curation > Items` page by adding a partial that renders your button to the `Spotlight::Engine` configuration (in e.g. an initializer):
 
 ```
-Spotlight::Engine.config.new_resource_partials += ['my_application_custom_resource/form']
+# as top level tab
+Spotlight::Engine.config.resource_partials += ['my_application_custom_resource/form']
+# or, a as tab under "external resources"
+Spotlight::Engine.config.external_resources_partials += ['my_application_custom_resource/form']
 ```
 
 This partial should render a form, wired into a controller that creates (and saves) a new `MyApplicationCustomResource`. Generally, this should be constructed similarly to any Rails CRUD resource (e.g. [http://guides.rubyonrails.org/getting_started.html#getting-up-and-running](from the Rails guides)). 
