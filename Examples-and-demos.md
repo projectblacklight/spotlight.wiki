@@ -1,6 +1,7 @@
 ### Spotlight exhibit websites
 
 - [Maps of Africa](https://exhibits.stanford.edu/maps-of-africa) (Stanford University Libraries)
+- [Victoria to Vimy](http://exhibits2.library.uvic.ca/spotlight/wwi) (University of Victoria Libraries)
 
 ### Demo videos
 
