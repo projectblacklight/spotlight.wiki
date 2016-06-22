@@ -1,6 +1,6 @@
 ### Spotlight exhibit websites
 
-- [Maps of Africa](https://exhibits.stanford.edu/maps-of-africa) (Stanford University Libraries)
+- [Bob Fitch Photography Archive](https://exhibits.stanford.edu/fitch) (Stanford University Libraries)
 - [Victoria to Vimy](http://victoriatovimy.ca) (University of Victoria Libraries)
 
 ### Demo videos
