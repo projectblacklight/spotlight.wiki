@@ -1,6 +1,6 @@
 ### Spotlight exhibit websites
 
-- [Bob Fitch Photography Archive](https://exhibits.stanford.edu/fitch) (Stanford University Libraries)
+- [Bob Fitch Photography Archive](https://exhibits.stanford.edu/fitch) (Stanford University Libraries) and [others](https://exhibits.stanford.edu)
 - [Victoria to Vimy](http://victoriatovimy.ca) (University of Victoria Libraries)
 
 ### Demo videos
