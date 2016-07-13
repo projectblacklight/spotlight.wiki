@@ -110,8 +110,6 @@ The ci rake task will build a Spotlight-based application, start Solr, run the t
 $ rake ci
 ```
 
-See [[Testing|Testing]] for more information.
-
 ## Running RuboCop
 
 [RuboCop](https://github.com/bbatsov/rubocop) is used to enforce consistent coding style, and is part of the Spotlight Travis continuous integration build.  `$ rake rubocop` (from the top level) will show anything flagged by RuboCop as non-conformant.
