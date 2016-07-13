@@ -25,4 +25,3 @@ Building an exhibit
 
 Development
 - [[Contributing to Spotlight|Contributing-to-Spotlight]]
-- [[Testing|Testing]]
