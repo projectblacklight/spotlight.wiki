@@ -1,13 +1,13 @@
 Spotlight is a Rails engine and needs to be used in the context of a Rails application. We use [engine_cart](https://github.com/cbeer/engine_cart) to create an internal test application.
 
-Spotlight uses Solr as part of its integration tests. We use [jettywrapper](https://github.com/projecthydra/jettywrapper) to manage the Solr instance used for development and test. We use a [jetty instance preloaded with Solr](https://github.com/projectblacklight/blacklight-jetty/releases) maintained by [projectblacklight](https://github.com/projectblacklight).
+Spotlight uses Solr as part of its integration tests. We use [solr_wrapper](https://github.com/cbeer/solr_wrapper) to manage the Solr instance used for development and test, using the Solr schema and configuration [distributed with the project](https://github.com/projectblacklight/spotlight/tree/master/solr_conf/conf).
 
-Our `rake ci` and `rake spotlight:server` tasks use engine_cart and Solr automatically, but you can refer to [engine_cart](https://github.com/cbeer/engine_cart) and [jettywrapper](https://github.com/projecthydra/jettywrapper) documentation to work with these tools outside of those rake tasks.
+Our `rake ci` and `rake spotlight:server` tasks use engine_cart and Solr automatically, but you can refer to [engine_cart](https://github.com/cbeer/engine_cart) and [solr_wrapper](https://github.com/projecthydra/solr_wrapper) documentation to work with these tools outside of those rake tasks.
 
 ## Prerequisities
 
 1. Ruby (2.2.0 or greater)
-2. Java (7 or greater) *for Solr*
+2. Java (8 or greater) *for Solr*
 3. ImageMagick (http://www.imagemagick.org/script/index.php) due to [carrierwave](https://github.com/carrierwaveuploader/carrierwave#adding-versions)
 4. PhantomJS (https://github.com/teampoltergeist/poltergeist#installing-phantomjs) - for testing javascript
 
@@ -19,14 +19,6 @@ Our `rake ci` and `rake spotlight:server` tasks use engine_cart and Solr automat
 4. Install gems used by spotlight: `$ bundle install`.
 
 Note: if your system is confused by conflicting gem versions, you may need to add "bundle exec" to the beginning of each command, e.g. `$ bundle exec rake engine_cart:generate`.  This ensures the command is run in the context of bundler's gem version management.
-
-You *may* need to do the following:
-
-```
-$ rake jetty:download
-$ rake jetty:unzip
-$ rake jetty:environment
-```
 
 ## Running the test app 
 
@@ -46,38 +38,29 @@ If you wish to work with the testing rails app independently of Solr, see below.
 #### To restart the test app (and Solr) in a pristine state:
 
 ```
-$ rake jetty:stop
-$ rake spotlight:server
+$ solr_wrapper
+$ rake engine_cart:server
 ```
 
 ## Gotcha
 
-Sometimes jetty doesn't shut down properly.  You can check by seeing if jetty is running:
+Sometimes solr doesn't shut down properly.  You can check by seeing if solr is running:
 ```
-$ ps -eaf | grep jetty
+$ ps -eaf | grep solr
 ```
 
-If there is a jetty process running, you can stop it (from the top directory of the project) with
-```
-$ rake jetty:stop
-```
 
 ## Using Jetty Solr for development
 
-Spin up jetty:
+Spin up solr (in a new tab or window):
 ```
-$ rake jetty:start
-```
-
-Shut down jetty when done:
-```
-$ rake jetty:stop
+$ solr_wrapper
 ```
 
-Reset jetty to pristine state (e.g. remove Solr docs):
+
+Reset solr to pristine state (e.g. remove Solr docs, core, etc):
 ```
-$ rake jetty:clean
-$ rake spotlight:configure_jetty
+$ solr_wrapper clean
 ```
 
 
@@ -91,7 +74,7 @@ creates a pristine testing Blacklight Rails app for spotlight at spec/internal.
 
 You will need an initial admin user:
 ```
-$ cd spec/internal
+$ cd .internal_test_app
 $ rake spotlight:initialize
 ```
 
@@ -115,7 +98,7 @@ $ rake spotlight_test:solr:seed
 #### Clean out testing Rails application
 To clean out the testing app: (from top level directory)
 ```
-$ rake engine_cart:generate
+$ rake engine_cart:regenerate
 ```
 
 
@@ -124,7 +107,6 @@ $ rake engine_cart:generate
 The ci rake task will build a Spotlight-based application, start Solr, run the tests, and then shut down Solr when the tests are finished. Solr should not be running already when you run the tests.
 
 ```
-$ rake jetty:stop
 $ rake ci
 ```
 
