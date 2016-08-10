@@ -152,7 +152,7 @@ end
 ```
 
 ```erb
-<%= form_for(MyApplicationCustomResource.new, url: my_application_custom_resources_path(exhibit_id: current_exhibit)) do |f| %>
+<%= form_for([current_exhibit, @resource.becomes(MyApplicationCustomResource)], url: my_application_custom_resources_path(exhibit_id: current_exhibit)) do |f| %>
   <%= f.text_field :url  %>
   <%= f.submit t('.add_item'), class: 'btn btn-primary' %>
 <% end if can? :manage, MyApplicationCustomResource %>
