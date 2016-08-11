@@ -87,75 +87,40 @@ Spotlight::Engine.config.solr_fields.text_suffix = "_tesim".freeze # text, store
 
 ## On-demand resource indexing
 
-Another supported resource configuration allows the curator to select resources within the exhibit. To configure this user experience, you need to write some basic Ruby code. First, you need a model that can convert a `Spotlight::Resource` into a Solr hash, e.g.
+Another supported resource configuration allows the curator to select resources within the exhibit. To configure this user experience, you need to write some basic Ruby code. First, use the `spotlight:scaffold_resource` generator to create the model-view-controller classes.
+
+```console
+$ bundle exec rails generate spotlight:scaffold_resource example
+```
+
+Update the generated `ExampleResource` model with your custom model behavior and stored attributes:
+
+```
+class ExampleResource < Spotlight::Resource
+  store :data, accessors: [:values]
+end
+```
+
+Update the generated `ExampleBuilder` with code to convert the `ExampleResource` into a Solr hash, e.g.
 
 ```ruby
-class MyApplicationCustomResource < Spotlight::Resource
+class ExampleBuilder < Spotlight::SolrDocumentBuilder
   def to_solr
-    super.merge({ some: :values })
+    super.merge({ some: resource.values })
   end
 end
 ```
 
-Spotlight::Resource provides your model with several attributes:
+The document builder has access to `resource`, an instance of the `ExampleResource`, which provides your builder with several attributes:
 
 - `#exhibit`, the exhibit that this resource belongs to
 - `#data`, a serialized hash that your application can put arbitrary data into
-- `#to_solr`, a starter Solr document hash containing some common metadata
 
-You can add a tab to the `Curation > Items` page by adding a partial that renders your button to the `Spotlight::Engine` configuration (in e.g. an initializer):
-
-```
-# as top level tab
-Spotlight::Engine.config.resource_partials += ['my_application_custom_resource/form']
-# or, a as tab under "external resources"
-Spotlight::Engine.config.external_resources_partials += ['my_application_custom_resource/form']
-```
-
-This partial should render a form, wired into a controller that creates (and saves) a new `MyApplicationCustomResource`. Generally, this should be constructed similarly to any Rails CRUD resource (e.g. [http://guides.rubyonrails.org/getting_started.html#getting-up-and-running](from the Rails guides)). 
-
-At a minimum, you'll probably want a controller with a create action (to receive the POSTed form data), e.g.:
-
-```ruby
-# config/routes.rb
-resource :my_application_custom_resources, only: [:create]
-```
-
-```ruby
-class MyApplicationCustomResourcesController < ApplicationController
-  before_filter :authenticate_user!
-  load_and_authorize_resource :exhibit, class: Spotlight::Exhibit
-  before_filter :build_resource
-  authorize_resource
-
-  def create
-    if @resource.save_and_index
-      redirect_to spotlight.admin_exhibit_catalog_index_path(current_exhibit)
-    else
-      render 'edit'
-    end
-  end
-
-  private
-  def build_resource
-    @resource = begin
-      r = MyApplicationCustomResource.new resource_params
-      r.exhibit = current_exhibit
-      r
-    end
-  end
-
-  def resource_params
-    params.require(:my_application_custom_resource).permit(:data)
-  end
-end  
-```
+Finally, update the generated form to add any additional form fields:
 
 ```erb
-<%= form_for([current_exhibit, @resource.becomes(MyApplicationCustomResource)], url: my_application_custom_resources_path(exhibit_id: current_exhibit)) do |f| %>
-  <%= f.text_field :url  %>
+<%= form_for([current_exhibit, @resource.becomes(ExampleResource)]) do |f| %>
+  <%= f.text_field :values  %>
   <%= f.submit t('.add_item'), class: 'btn btn-primary' %>
-<% end if can? :manage, MyApplicationCustomResource %>
+<% end if can? :manage, ExampleResource %>
 ```
-
-## Working with an existing index (e.g. from sufia)
