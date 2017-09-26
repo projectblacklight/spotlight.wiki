@@ -116,11 +116,15 @@ The document builder has access to `resource`, an instance of the `ExampleResour
 - `#exhibit`, the exhibit that this resource belongs to
 - `#data`, a serialized hash that your application can put arbitrary data into
 
-Finally, update the generated form to add any additional form fields:
+Update the generated form to add any additional form fields:
 
 ```erb
 <%= form_for([current_exhibit, @resource.becomes(ExampleResource)]) do |f| %>
   <%= f.text_field :values  %>
   <%= f.submit t('.add_item'), class: 'btn btn-primary' %>
 <% end if can? :manage, ExampleResource %>
+```
+Finally, add the form to the external_resources_partials in the `config/spotlight_initializer.rb` file:
+```ruby
+Spotlight::Engine.config.external_resources_partials += ['example_resources/form']
 ```
