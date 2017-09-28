@@ -107,6 +107,8 @@ Update the generated `ExampleBuilder` with code to convert the `ExampleResource`
 class ExampleBuilder < Spotlight::SolrDocumentBuilder
   def to_solr
     super.merge({ some: resource.values })
+    # TIP: Make sure that your document's `unique_key` is the correct type. 
+    # (e.g. if `unique_key == :id`, you should not use `"id"` as your Hash key
   end
 end
 ```
