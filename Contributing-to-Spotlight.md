@@ -9,7 +9,6 @@ Our `rake ci` and `rake spotlight:server` tasks use engine_cart and Solr automat
 1. Ruby (2.2.0 or greater)
 2. Java (8 or greater) *for Solr*
 3. ImageMagick (http://www.imagemagick.org/script/index.php) due to [carrierwave](https://github.com/carrierwaveuploader/carrierwave#adding-versions)
-4. PhantomJS (https://github.com/teampoltergeist/poltergeist#installing-phantomjs) - for testing javascript
 
 ## One time setup
 
