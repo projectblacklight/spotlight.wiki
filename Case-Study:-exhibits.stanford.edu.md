@@ -15,7 +15,7 @@ Given the approach we chose, we needed an automated way to create and deploy new
 
 ![screen shot 2015-03-17 at 7 53 18 am](https://cloud.githubusercontent.com/assets/111218/6689966/b6afefcc-cc7a-11e4-93c6-9dce1e78b1cd.png)
 
-After submitting the form, the request enters into an `ActiveJob` queue (backed by `delayed_job` in our deployment) where it is picked up by various workers that:
+After submitting the form, the request enters into an `ActiveJob` queue (backed by `sidekiq` in our deployment) where it is picked up by various workers that:
 
 - create a new Solr collection using a base solr configuration,
 - create a new MySQL database,
@@ -33,7 +33,7 @@ All exhibits currently share a [common template application](https://github.com/
 
 ### PURL indexing
 
-We're implemented [on-demand resource indexing](https://github.com/sul-dlss/spotlight/wiki/Resource-Scenarios#on-demand-resource-indexing) for [PURL](http://purl.stanford.edu) resources. This indexing uses the same indexing logic that we use when indexing digital resources into [SearchWorks](http://searchworks.stanford.edu).
+We're implemented [on-demand resource indexing](https://github.com/sul-dlss/spotlight/wiki/Resource-Scenarios#on-demand-resource-indexing) for [PURL](https://purl.stanford.edu) resources. This indexing uses the same indexing logic that we use when indexing digital resources into [SearchWorks](https://searchworks.stanford.edu).
 
 The curator can provide a list of digital object (or collection) identifiers and the application will index the items.
 
