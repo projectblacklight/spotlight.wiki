@@ -14,7 +14,7 @@ Translations can be managed for many user facing components within the Spotlight
 
 
 ## Technical approach
-Spotlight's translations uses Rails [i18n](http://guides.rubyonrails.org/i18n.html) with an optional database backed backend, [i18n-active_record](https://github.com/svenfuchs/i18n-active_record). For adopters not using multilingual Exhibits, it is recommended to disable the additional i18n configuration added in `config/initializers/translation.rb`
+Spotlight's translations uses Rails [i18n](http://guides.rubyonrails.org/i18n.html) with an optional database backed backend, [i18n-active_record](https://github.com/svenfuchs/i18n-active_record). For adopters not using multilingual Exhibits, it is recommended to not change the `I18n.backend` as it is in `config/initializers/translation.rb`
 
 ## Configuration
 Spotlight v2.0 comes configured with eight languages out of the box, `[de, en, es, fr, it, pt-br, sq, zh]`. These are the languages chosen, only because they are the defaults available from [Blacklight](https://github.com/projectblacklight/blacklight/tree/master/config/locales) at the time of this feature development. To remove or add to this list, configure your `config/application.rb` by setting the following:
