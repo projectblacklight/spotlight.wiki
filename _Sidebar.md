@@ -6,7 +6,7 @@ Configuration
 - [[Blacklight|Blacklight]]
 - [[Page widgets|Page-widgets]]
 - [[Resource scenarios|Resource-Scenarios]]
-- [[Image versions|Image-Versions]]
+- [[Image sizes|Image-Sizes]]
 - [[Queueing backends|Queueing-backends]]
 
 Case studies
