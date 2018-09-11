@@ -2,6 +2,7 @@
 
 - [Bob Fitch Photography Archive](https://exhibits.stanford.edu/fitch) (Stanford University Libraries) and [other Stanford exhibits](https://exhibits.stanford.edu)
 - [Victoria to Vimy](http://victoriatovimy.ca) (University of Victoria Libraries)
+- [Digital PUL](https://dpul.princeton.edu/) (Princeton University Library)
 
 ### Demo videos
 
