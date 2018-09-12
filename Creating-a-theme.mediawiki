@@ -21,4 +21,5 @@ To add a theme to Spotlight:
 
 6. Add your theme name to config/initializers/spotlight_initializer.rb:
 
-  Spotlight::Engine.config.exhibit_themes = %w[ default nothumb ]
+  Spotlight::Engine.config.exhibit_themes = %w[nothumb default] 
+
