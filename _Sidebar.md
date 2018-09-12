@@ -8,6 +8,7 @@ Configuration
 - [[Resource scenarios|Resource-Scenarios]]
 - [[Image sizes|Image-Sizes]]
 - [[Queueing backends|Queueing-backends]]
+- [[Creating a theme|Creating a theme]]
 
 Case studies
 - [[exhibits.stanford.edu|Case-Study:-exhibits.stanford.edu]]
