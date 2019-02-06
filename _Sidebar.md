@@ -9,6 +9,7 @@ Configuration
 - [[Image sizes|Image-Sizes]]
 - [[Queueing backends|Queueing-backends]]
 - [[Creating a theme|Creating a theme]]
+- [[Configure S3 data storage|s3_datastore]]
 
 Case studies
 - [[exhibits.stanford.edu|Case-Study:-exhibits.stanford.edu]]
