@@ -6,7 +6,7 @@ The configurations use the original defaults if ENV['S3_KEY_ID'] is not present.
 
 ### Environment Setup
 
-Setup environment variables to hold the S3 data location info. (For my implementation on Elastic Beanstalk, the variables were defined on AWS and referenced in app.)
+Setup environment variables to hold the S3 data location info. (For my implementation on Elastic Beanstalk, the variables were defined on AWS and referenced in the Spotlight app.)
 
 ```
 ENV['S3_BUCKET']
