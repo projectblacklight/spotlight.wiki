@@ -10,6 +10,7 @@ Configuration
 - [[Queueing backends|Queueing-backends]]
 - [[Creating a theme|Creating a theme]]
 - [[Configure S3 data storage|Configure S3 data storage]]
+- [[Translations and Internationalization|Translations]]
 
 Case studies
 - [[exhibits.stanford.edu|Case-Study:-exhibits.stanford.edu]]
