@@ -11,6 +11,7 @@ Configuration
 - [[Creating a theme|Creating a theme]]
 - [[Configure S3 data storage|Configure S3 data storage]]
 - [[Translations and Internationalization|Translations]]
+- [[Adding new navigation menu items|Adding new navigation menu items]]
 
 Case studies
 - [[exhibits.stanford.edu|Case-Study:-exhibits.stanford.edu]]
