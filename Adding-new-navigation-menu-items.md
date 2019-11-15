@@ -35,7 +35,7 @@ Our route should be nested within the exhibits route for consistency with other 
 
 ```ruby
 # in config/routes.rb
-resources :exhibits, only: [] do
+resources :exhibits, only: [], path: '/' do
   resource :blorgh, only: :show
 end
 ```
