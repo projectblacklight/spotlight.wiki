@@ -28,3 +28,9 @@ config.i18n_locales = {
 ```
 
 After doing this, you will likely also need to provide additional locales for Spotlight and other dependencies for your added language. Spotlight only has locale files [available in English](https://github.com/projectblacklight/spotlight/tree/master/config/locales), but these can be can be [translated to another language](http://guides.rubyonrails.org/i18n.html#providing-translations-for-internationalized-strings). Any additional language translations are most welcome as a contribution to the project.
+
+## Translations in other projects
+Spotlight uses several other projects which may also need translations to take full advantage of Spotlight's internationalization.
+ - [Blacklight](https://github.com/projectblacklight/blacklight) - The parent project in which many translations are inherited from
+ - [blacklight-gallery](https://github.com/projectblacklight/blacklight-gallery) - Used by Spotlight to provide additional views
+ - [blacklight-heatmaps](https://github.com/sul-dlss/blacklight_heatmaps) - Useful for a map visualization 
