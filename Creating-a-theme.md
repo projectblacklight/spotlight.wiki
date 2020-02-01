@@ -24,3 +24,18 @@
 6. Add your theme name to config/initializers/spotlight_initializer.rb:
 
     `Spotlight::Engine.config.exhibit_themes = %w[nothumb default]`
+
+
+## Adding custom exhibit specific theme logic
+The method above makes the configured themes available to all exhibits. If you would like to create your own exhibit specific theme availability logic, you can set provide code to do that as a `Proc` set as the `Spotlight::Exhibit.themes_selector`. This `Proc` will receive the exhibit instance so any data about the exhibit can be used to determine the list of themes that should be available.
+
+```ruby
+Spotlight::Exhibit.themes_selector = ->(exhibit) do
+  if exhibit.slug == 'exhibit-that-gets-custom-theme'
+    %[default customTheme]
+  else
+    %[default]
+  end
+end
+
+```
