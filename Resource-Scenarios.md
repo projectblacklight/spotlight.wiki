@@ -97,23 +97,33 @@ Update the generated `ExampleResource` model with your custom model behavior and
 
 ```
 class ExampleResource < Spotlight::Resource
-  store :data, accessors: [:values]
-end
-```
-
-Update the generated `ExampleBuilder` with code to convert the `ExampleResource` into a Solr hash, e.g.
-
-```ruby
-class ExampleBuilder < Spotlight::SolrDocumentBuilder
-  def to_solr
-    super.merge({ some: resource.values })
-    # TIP: Make sure that your document's `unique_key` is the correct type. 
-    # (e.g. if `unique_key == :id`, you should not use `"id"` as your Hash key
+  def self.indexing_pipeline
+    @indexing_pipeline ||= super.dup.tap do |pipeline|
+      # your pipeline here...
+    end
   end
 end
 ```
 
-The document builder has access to `resource`, an instance of the `ExampleResource`, which provides your builder with several attributes:
+Update the generated `ExampleResource` pipeline with code to convert the resource into a Solr hash, e.g.
+
+```ruby
+class ExampleResource < Spotlight::Resource
+  def self.indexing_pipeline
+    @indexing_pipeline ||= super.dup.tap do |pipeline|
+      # call the to_solr method on the resource, and apply Spotlight's default data
+      pipeline.transforms = [Spotlight::Etl::Sources::SourceMethodSource(:to_solr)] + pipeline.transforms
+    end
+  end
+
+  def to_solr
+    # your hash here:
+    # { }
+  end
+end
+```
+
+An instance of the `ExampleResource` provides several out-of-the-box attributes:
 
 - `#exhibit`, the exhibit that this resource belongs to
 - `#data`, a serialized hash that your application can put arbitrary data into
