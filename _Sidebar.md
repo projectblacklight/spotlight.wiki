@@ -24,6 +24,7 @@ Building an exhibit
 - Creating feature pages
 - Creating about pages
 - Creating browse categories
+- [[Exhibit on exhibits|https://exhibits.stanford.edu/exhibits-documentation]] - Stanford specific, yet generalizable
 
 [[Examples and demos|Examples-and-demos]]
 
