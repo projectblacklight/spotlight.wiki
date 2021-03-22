@@ -9,5 +9,5 @@
 - [University of California at San Diego](https://exhibits.ucsd.edu/) 
 - [University of California at Santa Barbara](https://spotlight.library.ucsb.edu/) 
 - [University of Oregon](https://expo.uoregon.edu/) 
-- University of Texas at Austin - production release coming soon
+- [University of Texas at Austin](https://exhibits.lib.utexas.edu/)
 - [University of Victoria](https://exhibits.library.uvic.ca/spotlight/) 
