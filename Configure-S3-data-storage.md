@@ -60,7 +60,7 @@ if S3.connected?
     aws_file = Spotlight::FeaturedImage.find(id).image.file
     raise Riiif::ImageNotFoundError, "unable to find file for #{id}" if aws_file.nil?
 
-    aws_file.file.presigned_url('GET')
+    aws_file.file.presigned_url(':get')
   end
 else
   Riiif::Image.file_resolver = Spotlight::CarrierwaveFileResolver.new
@@ -71,3 +71,6 @@ end
 #
 Riiif::Engine.config.cache_duration_in_days = 365
 ```
+
+_MIGRATION NOTE: Previous documentation set the presigned_url to use `'GET'`.  A recent change brought to light that this was incorrect and just happened to work.  The code above that uses `:get` should be used instead.  When migrating to a later version of `aws-sdk-ruby` you will need to update the `riiif.rb` initializer.  No other change was made to the setup. 
+ This was discovered during a migration from Spotlight 2.13 to 3.x._
