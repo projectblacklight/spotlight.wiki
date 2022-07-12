@@ -1,4 +1,4 @@
-Spotlight uses [IIIF](http://iiif.io/) to handle viewing images that are uploaded for various purposes around the site.  There are configurable sizes in Spotlight that will be used in the IIIF API parameters to generate the various image sizes.  These various sizes are set in the [`Spotlight::Engine.config`](https://github.com/projectblacklight/spotlight/blob/master/lib/spotlight/engine.rb) and can be con figured locally in an initializer similar to other `Spotlight::Engine.config` options.
+Spotlight uses [IIIF](http://iiif.io/) to handle viewing images that are uploaded for various purposes around the site.  There are configurable sizes in Spotlight that will be used in the IIIF API parameters to generate the various image sizes.  These various sizes are set in the [`Spotlight::Engine.config`](https://github.com/projectblacklight/spotlight/blob/main/lib/spotlight/engine.rb) and can be con figured locally in an initializer similar to other `Spotlight::Engine.config` options.
 
 ## Thumbnails for pages, exhibits, uploaded items
 ### Square Thumbnail

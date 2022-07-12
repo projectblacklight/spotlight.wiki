@@ -1,6 +1,6 @@
 Spotlight is a Rails engine and needs to be used in the context of a Rails application. We use [engine_cart](https://github.com/cbeer/engine_cart) to create an internal test application.
 
-Spotlight uses Solr as part of its integration tests. We use [solr_wrapper](https://github.com/cbeer/solr_wrapper) to manage the Solr instance used for development and test, using the Solr schema and configuration [distributed with the project](https://github.com/projectblacklight/spotlight/tree/master/solr_conf/conf).
+Spotlight uses Solr as part of its integration tests. We use [solr_wrapper](https://github.com/cbeer/solr_wrapper) to manage the Solr instance used for development and test, using the Solr schema and configuration [distributed with the project](https://github.com/projectblacklight/spotlight/tree/main/solr_conf/conf).
 
 Our `rake ci` and `rake spotlight:server` tasks use engine_cart and Solr automatically, but you can refer to [engine_cart](https://github.com/cbeer/engine_cart) and [solr_wrapper](https://github.com/projecthydra/solr_wrapper) documentation to work with these tools outside of those rake tasks.
 
