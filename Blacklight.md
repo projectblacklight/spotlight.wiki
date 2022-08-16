@@ -37,6 +37,8 @@ Spotlight::Engine.config.upload_fields = [
 ]
 ```
 
+See [Blacklight's Configuration Results View](https://github.com/projectblacklight/blacklight/wiki/Configuration---Results-View) wiki page for more details on what can be provided in the `blacklight_options` Hash.
+
 ## Facet fields
 
 The default Spotlight configuration only shows "controlled vocabulary" metadata fields and Spotlight administrative facets (e.g. tags and visibility). To add additional facets or change the facet behavior, you should update your `CatalogController` configuration to add the appropriate [facet fields](https://github.com/projectblacklight/blacklight/wiki/Configuration---Facet-Fields).
