@@ -20,6 +20,23 @@ Out-of-the-box, Spotlight is configured to support only the Solr fields required
 
 Spotlight will populate the curator's list of available metadata fields using the CatalogController configuration. If the curator has already made configuration choices, these fields will be hidden in the search results view by default, and must be enabled from the `Curation > Metadata Fields` page.
 
+### Spotlight::UploadFieldConfig and Blacklight Configuration
+
+When using the `Spotlight::UploadFieldConfig` accepts a `blacklight_options` parameter.  The `blacklight_options` are passed to the `Blacklight::Configuration#add_index_field`.  In other words, you can use those `blacklight_options` to provide common configuration.
+
+```ruby
+Spotlight::Engine.config.upload_fields = [
+  Spotlight::UploadFieldConfig.new(
+    field_name: :spotlight_upload_description_tesim,
+    # Only render this field for actions named "show".  Which is by default
+    # showing a singular item, not the index/search page for items.
+    blacklight_options: { if: ->(context, *args) { context.action_name == "show" } },
+    label: -> { I18n.t(:'spotlight.search.fields.spotlight_upload_description_tesim') },
+    form_field_type: :text_area
+  )
+]
+```
+
 ## Facet fields
 
 The default Spotlight configuration only shows "controlled vocabulary" metadata fields and Spotlight administrative facets (e.g. tags and visibility). To add additional facets or change the facet behavior, you should update your `CatalogController` configuration to add the appropriate [facet fields](https://github.com/projectblacklight/blacklight/wiki/Configuration---Facet-Fields).
