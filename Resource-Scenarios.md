@@ -17,6 +17,7 @@ Items can be imported from external systems. Community-contributed gems provide 
 - https://github.com/jkeck/spotlight-flickr-resources
 - https://github.com/cbeer/spotlight-atom
 - https://github.com/cbeer/spotlight-import-internet_archive
+- https://github.com/harvard-lts/spotlight-oaipmh-resources
 
 ## Uploaded resources
 
