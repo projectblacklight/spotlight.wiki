@@ -13,7 +13,7 @@ The exhibit administrator can configure the available options.
 Items can be imported from external systems. Community-contributed gems provide prebuilt importing from common data sources:
 
 - https://github.com/sul-dlss/spotlight-iiif-resources (now merged into Spotlight)
-- https://github.com/sul-dlss/spotlight-dor-resources
+- https://github.com/sul-dlss/spotlight-dor-resources (now incorporated into [sul-dlss/exhibits](https://github.com/sul-dlss/exhibits))
 - https://github.com/jkeck/spotlight-flickr-resources
 - https://github.com/cbeer/spotlight-atom
 - https://github.com/cbeer/spotlight-import-internet_archive
