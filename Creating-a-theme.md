@@ -1,8 +1,8 @@
 ## Add your theme to Spotlight
 
-1. Name your theme (eg nothumb).
+1. Name your theme (e.g., 'nothumb').
 
-2. Create an image of your theme called <name>_preview.png and add it to app/assets/images/spotlight/themes (nothumb_preview.png)
+2. Create an image of your theme called {name}_preview.png and add it to app/assets/images/spotlight/themes (e.g., nothumb_preview.png)
 
 3. Edit application.css so that it doesn't have the call to include the tree or it will include itself in your theme's call.  You have to individually call all of the necessary files:
 
@@ -15,7 +15,7 @@
  */
 ```
 
-4. Create your CSS file called application_<name>.css and place it in app/assets/stylesheets
+4. Create your CSS file called application_{name}.css and place it in app/assets/stylesheets
 
 5. Add a precompile call for your CSS file in config/initializers/assets.rb:
 
