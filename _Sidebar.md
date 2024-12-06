@@ -2,6 +2,8 @@
 
 [[Installation|Installation]]
 
+[[User roles|User roles]]
+
 Configuration
 - [[Blacklight|Blacklight]]
 - [[Page widgets|Page-widgets]]
