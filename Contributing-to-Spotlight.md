@@ -75,15 +75,14 @@ $ rake engine_cart:clean
 Or simply remove the `.internal_test_app` directory
 
 ### Run the test app
+You can run the app via foreman (it will show css output) with
 
 ```
-$ rake engine_cart:server
+$ cd .internal_test_app
+$ bin/dev
 ```
 
-Or you can run the app via foreman (it will show css output) with
-```
-$ cd .internal_test_app && bin/dev
-```
+If you want to set breakpoints for interactive debugging, it's probably easier to use `bin/rails s`
 
 Spotlight will be running at [[http://localhost:3000|http://localhost:3000]].
 
