@@ -7,7 +7,7 @@ Our `rake ci` and `rake spotlight:server` tasks use engine_cart and Solr automat
 ## Prerequisities
 
 1. Ruby (3.2.0 or greater)
-2. Java (11 or greater; 17 is recommended by solr docs) *for Solr*
+2. Java (11 or greater; 17 is recommended by solr docs for solr 9) *for Solr*
 3. ImageMagick (http://www.imagemagick.org/script/index.php) due to [carrierwave](https://github.com/carrierwaveuploader/carrierwave#adding-versions)
 
 ## One time setup
