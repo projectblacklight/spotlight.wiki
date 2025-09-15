@@ -124,6 +124,6 @@ $ rubocop
 * Start a feature/bugfix branch.
 * Commit and push until you are happy with your contribution.
 * Make sure to add tests for it. This is important so we don't break it in a future version unintentionally.
-* After making your changes, be sure to run the [[Spotlight tests|Testing]] to make sure everything works.
+* After making your changes, be sure to run the tests to make sure everything works.
 * Make sure your changes pass [RuboCop](https://github.com/bbatsov/rubocop).
 * Submit your change as a [[Pull Request|http://help.github.com/pull-requests/]].
