@@ -14,12 +14,11 @@ Our `rake ci` and `rake spotlight:server` tasks use engine_cart and Solr automat
 
 1. Install the prerequisites above.
 2. Clone the spotlight git repo; `cd` in.
-3. Ensure you will be using Ruby 2.2.0 or greater.
 4. Install gems used by spotlight: `$ bundle install`.
 
 Note: if your system is confused by conflicting gem versions, you may need to add "bundle exec" to the beginning of each command, e.g. `$ bundle exec rake engine_cart:generate`.  This ensures the command is run in the context of bundler's gem version management.
 
-## Running the test app 
+## Running the test app (one command)
 
 The spotlight:server rake task will build a Spotlight-based application, start Solr, and run the built-in rails server.
 ```
@@ -34,36 +33,28 @@ Solr will run at [[http://localhost:8983/solr/blacklight-core|http://localhost:8
 
 If you wish to work with the testing rails app independently of Solr, see below.
 
-#### To restart the test app (and Solr) in a pristine state:
+## Running the test app (separate commands)
 
-```
-$ solr_wrapper
-$ rake engine_cart:server
-```
-
-## Gotcha
-
-Sometimes solr doesn't shut down properly.  You can check by seeing if solr is running:
-```
-$ ps -eaf | grep solr
-```
-
-
-## Using Jetty Solr for development
+### Run Solr
 
 Spin up solr (in a new tab or window):
 ```
 $ solr_wrapper
 ```
 
-
 Reset solr to pristine state (e.g. remove Solr docs, core, etc):
 ```
 $ solr_wrapper clean
 ```
 
+#### Gotcha
 
-## Spin up testing Rails app
+Sometimes solr doesn't shut down properly.  You can check by seeing if solr is running:
+```
+$ ps -eaf | grep solr
+```
+
+### Generate the test app
 
 ```
 $ rake engine_cart:generate
@@ -77,29 +68,34 @@ $ cd .internal_test_app
 $ rake spotlight:initialize
 ```
 
-And then you can start the rails testing app (from spec/internal):
+To delete the test app before regenerating it:
 ```
-$ rails s
+$ rake engine_cart:clean
+```
+Or simply remove the `.internal_test_app` directory
+
+### Run the test app
+
+```
+$ rake engine_cart:server
 ```
 
-Spotlight is now running at [[http://localhost:3000|http://localhost:3000]].
+Or you can run the app via foreman (it will show css output) with
+```
+$ cd .internal_test_app && bin/dev
+```
+
+Spotlight will be running at [[http://localhost:3000|http://localhost:3000]].
 
 Note that the testing app expects Solr to be running.
 
-You can change the testing app's location - refer to the [engine_cart](https://github.com/cbeer/engine_cart) documentation.
 
 #### Spotlight fixtures
-You may want to add the Spotlight fixtures to Solr (from spec/internal):
-```
-$ rake spotlight_test:solr:seed
-```
+You may want to add the Spotlight fixtures to Solr:
 
-#### Clean out testing Rails application
-To clean out the testing app: (from top level directory)
 ```
-$ rake engine_cart:regenerate
+$ rake spotlight:fixtures
 ```
-
 
 ## Running the tests
 
@@ -109,14 +105,22 @@ The ci rake task will build a Spotlight-based application, start Solr, run the t
 $ rake ci
 ```
 
+If you already have solr running and want to run the tests
+```
+$ rspec
+```
+
 ## Running RuboCop
 
-[RuboCop](https://github.com/bbatsov/rubocop) is used to enforce consistent coding style, and is part of the Spotlight Travis continuous integration build.  `$ rake rubocop` (from the top level) will show anything flagged by RuboCop as non-conformant.
+[RuboCop](https://github.com/bbatsov/rubocop) is used to enforce consistent coding style, and is part of the Spotlight continuous integration build.
 
+```
+$ rubocop
+```
 
 ## Making your changes
 
-* Fork the project.
+* Fork the project. Contributors can skip this step and use the project directly.
 * Start a feature/bugfix branch.
 * Commit and push until you are happy with your contribution.
 * Make sure to add tests for it. This is important so we don't break it in a future version unintentionally.
