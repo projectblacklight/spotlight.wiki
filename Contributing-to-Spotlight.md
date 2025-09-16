@@ -96,6 +96,13 @@ You may want to add the Spotlight fixtures to Solr:
 $ rake spotlight:fixtures
 ```
 
+To delete the solr index
+```
+rails c
+> Blacklight.default_index.connection.delete_by_query "*:*"
+> Blacklight.default_index.connection.commit
+```
+
 ## Running the tests
 
 The ci rake task will build a Spotlight-based application, start Solr, run the tests, and then shut down Solr when the tests are finished. Solr should not be running already when you run the tests.
