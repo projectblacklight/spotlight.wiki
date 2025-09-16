@@ -111,7 +111,7 @@ The ci rake task will build a Spotlight-based application, start Solr, run the t
 $ rake ci
 ```
 
-If you already have solr running and want to run the tests
+If you already have solr running and want to run the tests, first you have to either run the dev server to dynamically compile the assets, or you have to compiled them directly via `cd .internal_test_app && rake spec:prepare && cd -`
 ```
 $ rspec
 ```
