@@ -56,16 +56,16 @@ $ ps -eaf | grep solr
 
 ### Generate the test app
 
+Create a spotlight app for testing:
 ```
 $ rake engine_cart:generate
 ```
 
-creates a pristine testing Blacklight Rails app for spotlight at spec/internal.
-
+Create an initial admin with [default credentials](https://github.com/projectblacklight/spotlight/blob/5f70b00284167f118ba809f6f803126509f4a0ee/lib/tasks/spotlight_tasks.rake#L20-L21):
 You will need an initial admin user:
 ```
 $ cd .internal_test_app
-$ rake spotlight:initialize
+$ rake spotlight:seed_admin_user
 ```
 
 To delete the test app before regenerating it:
@@ -81,12 +81,11 @@ You can run the app via foreman (it will show css output) with
 $ cd .internal_test_app
 $ bin/dev
 ```
-
-If you want to set breakpoints for interactive debugging, it's probably easier to use `bin/rails s`
-
 Spotlight will be running at [[http://localhost:3000|http://localhost:3000]].
 
 Note that the testing app expects Solr to be running.
+
+If you want to set breakpoints for interactive debugging, it's probably easier to use `bin/rails s`. Check the Procfile in .internal_test_app for other processes
 
 
 #### Spotlight fixtures
