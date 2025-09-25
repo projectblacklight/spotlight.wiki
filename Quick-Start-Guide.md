@@ -12,30 +12,30 @@ There are detailed pages related to building exhibits underneath the “Building
 
 * **General Tips:**
 
-> * There is no need to publish your exhibit to see how it will look – this is built in to exhibit creation. As an exhibit creator, you are seeing how the exhibit will look when published, prior to publication. (IMAGE)
+1. There is no need to publish your exhibit to see how it will look – this is built in to exhibit creation. As an exhibit creator, you are seeing how the exhibit will look when published, prior to publication. (IMAGE)
 
-> * Remember to include a contact email for the person who should receive feedback emails about the exhibit. (IMAGE)
+1. Include a contact email for the person who should receive feedback emails about the exhibit. (IMAGE)
 
-> * Remember to check the box to show background image in masthead to display the masthead image you have selected for your exhibit site. (IMAGE)
+1. Check the box to show background image in masthead to display the masthead image you have selected for your exhibit site. (IMAGE)
 
-> * Remember to publish your browse categories and your about page(s) before you publish your exhibit, so you can see Browse and About in the top exhibit toolbar. (IMAGE)
+1. Publish your browse categories and your about page(s) before you publish your exhibit, so you can see Browse and About in the top exhibit toolbar. (IMAGE)
 
 * **Home:**
 
-> * This is the page all users land on first when ‘entering’ your exhibit. (IMAGE)
+1. This is the page all users land on first when ‘entering’ your exhibit. (IMAGE)
 
-> * A combination of text and images is best.  Use an eye-catching image or widget that features images from the exhibit.
+1. A combination of text and images is best.  Use an eye-catching image or widget that features images from the exhibit.
 
 * **About:**
 
-> * Add information about your exhibit, including at least one contact.
+1. Add information about your exhibit, including at least one contact.
 
-> * Remember to acknowledge staff who worked on the exhibit.
+1. Remember to acknowledge staff who worked on the exhibit.
 
 * **Browse:**
 
-> * Use Browse pages when you want your users to browse through curated subsets of your exhibit's items. (IMAGE)
+1. Use Browse pages when you want your users to browse through curated subsets of your exhibit's items. (IMAGE)
 
 * **Feature Pages:**
 
-> * Use curated feature pages to showcase and provide additional context for your collection. You can embed exhibit items, as well as videos and 3rd party content not available in your exhibit's search index on feature pages. (IMAGE)
+1. Use curated feature pages to showcase and provide additional context for your collection. You can embed exhibit items, as well as videos and 3rd party content not available in your exhibit's search index on feature pages. (IMAGE)
