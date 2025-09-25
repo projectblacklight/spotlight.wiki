@@ -6,7 +6,7 @@ Develop an ‘in-house’ exhibit creation workflow.  **Only site administrators
 
 > Ex. At Stanford, there is a request form and, if approved, a Zoom training session is scheduled between site administrators and exhibit owners.  There is also a pre-publication review that happens before exhibits are published to their site.
 
-Once approved, exhibit owners can navigate to their site by logging into their institution’s exhibits page and clicking on the login link. ![login screen](https://cornell.box.com/s/3j7xnyw1blcq15m6miimgi1uhnwf3pyc)
+Once approved, exhibit owners can navigate to their site by logging into their institution’s exhibits page and clicking on the login link. ![login screen](https://cornell.box.com/s/3j7xnyw1blcq15m6miimgi1uhnwf3pyc) 
 
 There are detailed pages related to building exhibits underneath the “Building an exhibit” heading on [the Spotlight wiki](https://github.com/projectblacklight/spotlight/wiki), but below are some essential tips:
 
