@@ -31,6 +31,3 @@ Building an exhibit
 [[Spotlight exhibit websites|Spotlight exhibit websites]]
 
 [[Examples and demos|Examples-and-demos]]
-
-Development
-- [[Contributing to Spotlight|Contributing-to-Spotlight]]
