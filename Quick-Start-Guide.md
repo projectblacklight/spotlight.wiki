@@ -1,6 +1,6 @@
 Curators for each exhibit upload a collection of images (jpg, jpeg, png, and tiff) and their associated metadata. Curators then have a few different options on how they can present that content to their users.  By leveraging custom metadata facets, browse categories with curatorial descriptions, and curated feature pages, exhibit curators can develop more engaging interactions with their collections.Establish exhibit creation workflow
 
-Develop an ‘in-house’ exhibit creation workflow.  Only site administrators can make exhibits, so you will need to create a ‘request’ mechanism for people to contact you regarding setting up an exhibit and most institutions include a review process or checklist before exhibits are published.
+Develop an ‘in-house’ exhibit creation workflow.  **Only site administrators can make exhibits**, so you will need to create a ‘request’ mechanism for people to contact you regarding setting up an exhibit and most institutions include a review process or checklist before exhibits are published.
 
 > Ex. At Cornell, there is a governance document that outlines what types of projects are considered for Spotlight exhibits and expectations for exhibit owners (including copyright and accessibility).  People interested in creating an exhibit contact a committee via email for approval and curator documentation is shared.
 
