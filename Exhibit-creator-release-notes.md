@@ -1,4 +1,4 @@
-# Purpose
+## Purpose
 Starting with the Spotlight 5.0 release, the community began creating release notes specifically for exhibit creators.
 This page highlights the most significant updates for those users and major platform changes.
 To see all release notes, including developer-focused details, visit the [Spotlight GitHub Releases page](https://github.com/projectblacklight/spotlight/releases).
