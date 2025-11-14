@@ -1,4 +1,5 @@
 # Purpose
+We started including exhibit creator-facing release notes concurrent with the 5.0.0 release.
 
 ## Version 5.2.0
 _This release is the result of the Spotlight Community Sprint (Sept 15–26, 2025). Released September 30, 2025. See the full list of tickets here:[ Spotlight v5.2.0 on GitHub](https://github.com/projectblacklight/spotlight/releases/tag/v5.2.0)._
