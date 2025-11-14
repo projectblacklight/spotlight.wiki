@@ -1,5 +1,7 @@
 [Home](https://github.com/sul-dlss/spotlight/wiki)
 
+[Exhibit creator release note](x)
+
 [[Installation|Installation]]
 
 [[User roles|User roles]]
