@@ -25,7 +25,7 @@ _This release is the result of the Spotlight Community Sprint (Sept 15–26, 202
 * Fixed the inability to change the facet label “Exhibit tag” at the application level
 
 ## Version 5.0.0
-_From September 2024 to February 2025 a group of Stanford developers and a UX designer worked to significantly upgrade Spotlight, resulting in a series of 4.x releases and a 5.0.0 release. The results of this effort were also documented in a [Spotlight Community Demo video](https://www.youtube.com/watch?v=8oLzXYl9zZY) and a [Spotlight at Stanford Demo video](https://www.youtube.com/watch?v=4vS55hcdxMY). Improvements achieved as part of that work include:_
+_From September 2024 to February 2025 a group of Stanford developers and a UX designer worked to significantly upgrade Spotlight, resulting in a 5.0.0 release. The results of this effort were also documented in a [Spotlight Community Demo video](https://www.youtube.com/watch?v=8oLzXYl9zZY). Improvements achieved as part of that work include:_
 
 ### Exhibit Creator Experience
 * Added support for the controlled vocabulary list used for exhibit tags 
