@@ -30,4 +30,4 @@ Building an exhibit
 
 Spotlight in Action
 - [[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
-- [[Examples and demos|Examples-and-demos]]
+- [[Examples & Demos|Examples-and-demos]]
