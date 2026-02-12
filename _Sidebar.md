@@ -22,7 +22,7 @@ Building an exhibit
 - Adding and managing items
 - Creating feature pages
 - Creating about pages
-- Creating browse categories
+- [Creating Browse Categories](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-browse-categories)
 - [[Exhibit on exhibits|https://exhibits.stanford.edu/exhibits-documentation]] - Stanford specific, yet generalizable
 
 [[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
