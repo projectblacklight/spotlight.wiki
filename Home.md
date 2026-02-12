@@ -19,9 +19,9 @@ Specifically, Spotlight is intended to be:
 
 Spotlight is a plug-in for [Blacklight](https://github.com/projectblacklight/blacklight), an open source, Ruby on Rails Engine that provides a basic discovery interface for searching an Apache Solr index.
 
-To get a better idea of what Spotlight is, take a look at our demo videos, especially the [tour of a completed Spotlight exhibit](https://www.youtube.com/watch?v=_A7vTbbiF4g) and the walkthrough of [building an exhibit with Spotlight](https://www.youtube.com/watch?v=qPJtgajJ4ic). See the [Spotlight YouTube playlist](https://www.youtube.com/playlist?list=PLrOZtzLTYPJdyzbZLzOrNxhsbexVySsQb) for more demo videos.
 
-![spotlight-stack-diagram](https://cloud.githubusercontent.com/assets/96776/6835506/729b07b6-d2f8-11e4-9482-3120f96b3206.png)
+
+
 
 ### Why Spotlight?
 
@@ -42,3 +42,5 @@ The first phase of development on Spotlight took place in the winter and spring 
 A subsequent series of development sprints at Stanford during the winter of 2015 focused on a range of improvements, including extending the variety and flexibility of the widgets used to compose pages, support for importing non-repository items into an exhibit, and enhancing the visual attractiveness of Spotlight-built exhibits. Stanford now has several [Spotlight exhibits in production](https://exhibits.stanford.edu).
 
 ![The Bob Fitch Photography Archive Spotlight exhibit](https://cloud.githubusercontent.com/assets/101482/10526174/1b057c5c-733e-11e5-9a58-20ca85f73437.png)
+
+![spotlight-stack-diagram](https://cloud.githubusercontent.com/assets/96776/6835506/729b07b6-d2f8-11e4-9482-3120f96b3206.png)
