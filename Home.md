@@ -19,28 +19,18 @@ Specifically, Spotlight is intended to be:
 
 Spotlight is a plug-in for [Blacklight](https://github.com/projectblacklight/blacklight), an open source, Ruby on Rails Engine that provides a basic discovery interface for searching an Apache Solr index.
 
-
-
-
-
 ### Why Spotlight?
 
-Like many institutions, at [Stanford Libraries](http://library.stanford.edu/) we have a wide range of great digital collections and a range of ways we can publicize and/or make those collections accessible to people. Like most institutions we have a general website, in our case the Stanford Libraries website, that among other features enables our librarians and curators to create their own blog posts, news articles, and other simple pages. These simple pages are quick and easy to produce, but they provide only a limited sense of the richness or character of the associated collection, and no direct access to the objects in the collection.
+Many institutions have a wide range of great digital collections and a range of ways collections can be publicized and/or made accessible to people. Most organizations have a general website, where it may be possible for staff like curators and librarians to create their own blog posts, news articles, and other simple pages.
 
-With a little more effort, our librarians and curators can put together&mdash;within the library website&mdash;a [mini-exhibit](http://library.stanford.edu/collections) for a collection. While creating these mini-exhibits are definitely possible for a non-web developer (our library site is based on Drupal), it's not trivial, and this mini-exhibit is still situated within the larger library website, which limits it from having an especially strong focus on the exhibit. A user can’t search or explore the items in these mini-exhibits, and to see complete metadata for an item, they have to leave the context of the exhibit.
+Various institutions make it possible for curators and librarians to create a mini-exhibit on their website, and these may be possible for a non-developer to build albeit with non-trivial effort. Functionality of a mini-exhibit can be limited, as it is typically not possible for a user to search or explore featured items. Further, to see complete metadata for an item, they have to leave the context of the exhibit.
 
-At the other other end of the spectrum, the [Digital Library Systems and Services group](http://library.stanford.edu/department/digital-library-systems-and-services-dlss) at Stanford does create dedicated digital collection websites that are very effective in highlighting the uniqueness and richness of some great collections. But these collections sites require a significant amount of time from a small development team over at least a few months to produce. Stanford University Libraries, like other institutions, have many great collections that deserve this sort of treatment, but we lack the resources to produce them very often. Recognition of this gap in our options for truly showcasing digital collections in a cost-effective, on-going way, and the fact that many other institutions face the same challenge, is what motivated the development of Spotlight.
+At the other end of the spectrum, some institutions create dedicated digital collection websites that are very effective in highlighting the uniqueness and richness of some great collections. But these collections sites require a significant amount of time by a small development team over at least a few months to produce. While there may be great collections that deserve this sort of treatment, resources are not typically available to produce them very often. Recognition of this gap in options for truly showcasing digital collections in a cost-effective, on-going way, and the fact that many other institutions face the same challenge, is what motivated the development of Spotlight.
 
-### History of Spotlight Development
+See [Spotlight History](https://exhibits.stanford.edu/exhibits-documentation/about/spotlight-history) for more information about the development of Spotlight.
 
-Spotlight was designed and developed primarily by the [Digital Library Systems and Services group](http://library.stanford.edu/department/digital-library-systems-and-services-dlss) at Stanford University. [Design began](https://github.com/sul-dlss/spotlight/wiki/Design:-Initial-Design) in the summer of 2013. We received feedback from the Hydra/Blacklight community at several stages during the initial design and development of Spotlight, most notably at the Hydra Partners meetings in September, 2013, and January, 2014, and at the [Open Repositories conference](https://www.conftool.com/or2014/index.php?page=browseSessions&form_session=23) in June, 2014.
+### Spotlight Functional Overview
 
-The first phase of development on Spotlight took place in the winter and spring of 2014; the first [production exhibit](https://exhibits.stanford.edu/maps-of-africa/default-exhibit) built with Spotlight launched in June, 2014. You can read more about that in the [launch announcement](http://library.stanford.edu/blogs/digital-library-blog/2014/06/stanford-university-libraries-completes-first-phase-development).
-
-![Maps of Africa Spotlight exhibit](https://cloud.githubusercontent.com/assets/101482/6693524/d8c43fbc-cc90-11e4-99e4-219c727e68af.png)
-
-A subsequent series of development sprints at Stanford during the winter of 2015 focused on a range of improvements, including extending the variety and flexibility of the widgets used to compose pages, support for importing non-repository items into an exhibit, and enhancing the visual attractiveness of Spotlight-built exhibits. Stanford now has several [Spotlight exhibits in production](https://exhibits.stanford.edu).
-
-![The Bob Fitch Photography Archive Spotlight exhibit](https://cloud.githubusercontent.com/assets/101482/10526174/1b057c5c-733e-11e5-9a58-20ca85f73437.png)
+[Placeholder for a paragraph containing a general technical overview related the diagram below.]
 
 ![spotlight-stack-diagram](https://cloud.githubusercontent.com/assets/96776/6835506/729b07b6-d2f8-11e4-9482-3120f96b3206.png)
