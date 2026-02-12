@@ -17,10 +17,11 @@ Configuration
 
 Case studies
 
-- [[Basic digital archive site|Case-Study:-basic-digital-archive]]
+
 
 Building an exhibit
 - [[Quick Start Guide|Quick-Start-Guide]]
+  - [[Basic digital archive site|Case-Study:-basic-digital-archive]]
 - [[Configuration settings|Configuration-settings]]
 - Adding and managing items
 - Creating feature pages
