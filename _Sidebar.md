@@ -1,6 +1,6 @@
-[Home](https://github.com/sul-dlss/spotlight/wiki)
-
-[Exhibit creator release notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
+About Spotlight
+- [Home](https://github.com/sul-dlss/spotlight/wiki)
+- [Exhibit creator release notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
 
 Configuration
 - [[Installation|Installation]]
