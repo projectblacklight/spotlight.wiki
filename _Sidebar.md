@@ -1,5 +1,5 @@
 About Spotlight
-- [Home](https://github.com/sul-dlss/spotlight/wiki)
+- [What is Spotlight?](https://github.com/sul-dlss/spotlight/wiki)
 - [Exhibit Creator Release Notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
 
 Configuration
