@@ -20,10 +20,13 @@ Building an exhibit
   - [[Basic digital archive site|Case-Study:-basic-digital-archive]]
 - [[Configuration settings|Configuration-settings]]
 - Adding and managing items
-- Creating feature pages
-- Creating about pages
+- [Creating Pages](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-pages) 
 - [Creating Browse Categories](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-browse-categories)
-- [[Exhibit on exhibits|https://exhibits.stanford.edu/exhibits-documentation]] - Stanford specific, yet generalizable
+- [Selecting & Formatting Widgets](https://exhibits.stanford.edu/exhibits-documentation/feature/selecting-formatting-widgets)
+- [Using Standard Widgets](https://exhibits.stanford.edu/exhibits-documentation/feature/using-standard-widgets)
+- [Using Exhibit Item Widgets](https://exhibits.stanford.edu/exhibits-documentation/feature/using-exhibit-item-widgets)
+- [Bulk Actions](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-actions)
+- [Bulk Updates](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-updates)
 
 [[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
 
