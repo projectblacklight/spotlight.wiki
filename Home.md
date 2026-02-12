@@ -1,4 +1,4 @@
-### What is Spotlight?
+## What is Spotlight?
 
 Spotlight is open source software that enables curators, librarians, and other content experts to easily build feature-rich websites that showcase collections and objects from a digital repository, uploaded items, or a combination of the two. Some institutions have found additional uses for Spotlight, such as:
 - A digital companion for a physical exhibit (especially useful after the physical exhibit is no longer available)
@@ -17,9 +17,7 @@ Specifically, Spotlight is intended to be:
 
 - **Flexible** — Spotlight exhibits can vary greatly in size and complexity; the curator can customize an exhibit site appropriately for a given collection and the goals for presenting it.
 
-Spotlight is a plug-in for [Blacklight](https://github.com/projectblacklight/blacklight), an open source, Ruby on Rails Engine that provides a basic discovery interface for searching an Apache Solr index.
-
-### Why Spotlight?
+## Why Spotlight?
 
 Many institutions have a wide range of great digital collections and a range of ways collections can be publicized and/or made accessible to people. Most organizations have a general website, where it may be possible for staff like curators and librarians to create their own blog posts, news articles, and other simple pages.
 
@@ -29,7 +27,9 @@ At the other end of the spectrum, some institutions create dedicated digital col
 
 See [Spotlight History](https://exhibits.stanford.edu/exhibits-documentation/about/spotlight-history) for more information about the development of Spotlight.
 
-### Spotlight Functional Overview
+## Spotlight Functional Overview
+
+Spotlight is a plug-in for [Blacklight](https://github.com/projectblacklight/blacklight), an open source, Ruby on Rails Engine that provides a basic discovery interface for searching an Apache Solr index.
 
 [Placeholder for a paragraph containing a general technical overview related the diagram below.]
 
