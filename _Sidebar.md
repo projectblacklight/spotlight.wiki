@@ -15,7 +15,7 @@
 - [[Translations and Internationalization|Translations]]
 - [[Adding New Navigation Menu Items|Adding new navigation menu items]]
 
-**Building an exhibit**
+**Building an Exhibit**
 - [[Quick Start Guide|Quick-Start-Guide]]
   - [[Basic Digital Archive Site|Case-Study:-basic-digital-archive]]
 - [[Configuration Settings|Configuration-settings]]
