@@ -13,7 +13,7 @@ Specifically, Spotlight is intended to be:
 
 - **Self-service** — A Spotlight exhibit can be created by librarians, curators, archivists and others who are not web developers.
 
-- **Integrated** — Spotlight can interoperate directly with the digital repository, enabling seamless population of the exhibit with digital objects and their metadata.
+- **Integrated** — Spotlight can interoperate directly with an institutional repository, enabling seamless population of the exhibit with digital objects and their metadata.
 
 - **Flexible** — Spotlight exhibits can vary greatly in size and complexity; the curator can customize an exhibit site appropriately for a given collection and the goals for presenting it.
 
