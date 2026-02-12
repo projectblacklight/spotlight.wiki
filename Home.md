@@ -5,7 +5,7 @@ Spotlight is open source software that enables librarians, curators, and other c
 - Highlighting the unique work of a department (such as library conservation, which also can assist with fundraising)
 - Classroom use by an instructor (where a published exhibit can be a collaborative work by students)
 - A catalog raisonné (advantageous for flexibility in adding newly digitized artworks over time, and a great alternative to the traditional/expensive print version)
-- The sky is the limit!  
+- Creative uses abound!  
 
 Specifically, Spotlight is intended to be:
 
