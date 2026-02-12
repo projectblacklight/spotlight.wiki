@@ -15,10 +15,6 @@ Configuration
 - [[Translations and Internationalization|Translations]]
 - [[Adding new navigation menu items|Adding new navigation menu items]]
 
-Case studies
-
-
-
 Building an exhibit
 - [[Quick Start Guide|Quick-Start-Guide]]
   - [[Basic digital archive site|Case-Study:-basic-digital-archive]]
