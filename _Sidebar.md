@@ -2,11 +2,12 @@
 
 [Exhibit creator release notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
 
-[[Installation|Installation]]
+
 
 [[User roles|User roles]]
 
 Configuration
+- [[Installation|Installation]]
 - [[Blacklight|Blacklight]]
 - [[Page widgets|Page-widgets]]
 - [[Resource scenarios|Resource-Scenarios]]
