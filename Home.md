@@ -31,6 +31,4 @@ See [Spotlight History](https://exhibits.stanford.edu/exhibits-documentation/abo
 
 Spotlight is a plug-in for [Blacklight](https://github.com/projectblacklight/blacklight), an open source, Ruby on Rails Engine that provides a basic discovery interface for searching an Apache Solr index.
 
-[Placeholder for a paragraph containing a general technical overview related the diagram below.]
-
 ![spotlight-stack-diagram](https://cloud.githubusercontent.com/assets/96776/6835506/729b07b6-d2f8-11e4-9482-3120f96b3206.png)
