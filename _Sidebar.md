@@ -1,8 +1,8 @@
-About Spotlight
+**About Spotlight**
 - [What is Spotlight?](https://github.com/sul-dlss/spotlight/wiki)
 - [Exhibit Creator Release Notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
 
-Configuration
+**Configuration**
 - [[Installation|Installation]]
 - [[User Roles|User roles]]
 - [[Blacklight|Blacklight]]
@@ -15,7 +15,7 @@ Configuration
 - [[Translations and Internationalization|Translations]]
 - [[Adding New Navigation Menu Items|Adding new navigation menu items]]
 
-Building an exhibit
+**Building an exhibit**
 - [[Quick Start Guide|Quick-Start-Guide]]
   - [[Basic Digital Archive Site|Case-Study:-basic-digital-archive]]
 - [[Configuration Settings|Configuration-settings]]
@@ -28,6 +28,6 @@ Building an exhibit
 - [Bulk Actions](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-actions)
 - [Bulk Updates](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-updates)
 
-Spotlight in Action
+**Spotlight in Action**
 - [[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
 - [[Examples & Demos|Examples-and-demos]]
