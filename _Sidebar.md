@@ -25,6 +25,6 @@ Building an exhibit
 - Creating browse categories
 - [[Exhibit on exhibits|https://exhibits.stanford.edu/exhibits-documentation]] - Stanford specific, yet generalizable
 
-[[Spotlight exhibit websites|Spotlight exhibit websites]]
+[[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
 
 [[Examples and demos|Examples-and-demos]]
