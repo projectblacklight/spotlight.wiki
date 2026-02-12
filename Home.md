@@ -1,10 +1,11 @@
 ### What is Spotlight?
 
 Spotlight is open source software that enables librarians, curators, and other content experts to easily build feature-rich websites that showcase collections and objects from a digital repository, uploaded items, or a combination of the two. Some institutions have found additional uses for Spotlight, such as:
-- A digital companion for a physical exhibit (especially useful after the physical exhibit is not longer available)
+- A digital companion for a physical exhibit (especially useful after the physical exhibit is no longer available)
 - Highlighting the unique work of a department (such as library conservation, which also assists with fundraising)
 - Classroom use by an instructor (where a published exhibit can be a collaborative work by students)
-- A catalog raisonné (advantageous for flexibility in adding newly digitized artworks over time, and a great alternative to a traditional/expensive print version)  
+- A catalog raisonné (advantageous for flexibility in adding newly digitized artworks over time, and a great alternative to a traditional/expensive print version)
+- The sky is the limit!  
 
 Specifically, Spotlight is intended to be:
 
