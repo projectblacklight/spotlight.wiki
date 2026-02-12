@@ -1,6 +1,6 @@
 ### What is Spotlight?
 
-Spotlight is open source software that enables librarians, curators, and other content experts to easily build feature-rich websites that showcase collections and objects from a digital repository, uploaded items, or a combination of the two. Some institutions have found additional uses for Spotlight, such as:
+Spotlight is open source software that enables curators, librarians, and other content experts to easily build feature-rich websites that showcase collections and objects from a digital repository, uploaded items, or a combination of the two. Some institutions have found additional uses for Spotlight, such as:
 - A digital companion for a physical exhibit (especially useful after the physical exhibit is no longer available)
 - Highlighting the unique work of a department (such as library conservation, which also can assist with fundraising)
 - Classroom use by an instructor (where a published exhibit can be a collaborative work by students)
