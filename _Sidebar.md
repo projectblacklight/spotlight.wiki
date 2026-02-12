@@ -16,7 +16,7 @@ Configuration
 - [[Adding new navigation menu items|Adding new navigation menu items]]
 
 Case studies
-- [[exhibits.stanford.edu|Case-Study:-exhibits.stanford.edu]]
+
 - [[Basic digital archive site|Case-Study:-basic-digital-archive]]
 
 Building an exhibit
