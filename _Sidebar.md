@@ -17,7 +17,7 @@ Configuration
 
 Building an exhibit
 - [[Quick Start Guide|Quick-Start-Guide]]
-  - [[Basic digital archive site|Case-Study:-basic-digital-archive]]
+  - [[Basic Digital Archive Site|Case-Study:-basic-digital-archive]]
 - [[Configuration Settings|Configuration-settings]]
 - Adding & Managing Items
 - [Creating Pages](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-pages) 
