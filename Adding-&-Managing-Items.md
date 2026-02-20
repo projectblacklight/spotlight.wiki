@@ -79,8 +79,6 @@ The template includes:
 - Core metadata fields  
 - Any custom metadata fields defined for your exhibit  
 
----
-
 ### Step 2: Prepare Your Spreadsheet
 
 1. Open the template in a spreadsheet application.
@@ -95,8 +93,6 @@ For each item:
 - Fill in any relevant metadata fields.
 
 When finished, save the file as a **CSV**.
-
----
 
 ### Step 3: Upload the CSV
 
