@@ -19,7 +19,7 @@
 - [[Quick Start Guide|Quick-Start-Guide]]
   - [[Basic Digital Archive Site|Case-Study:-basic-digital-archive]]
 - [[Configuration Settings|Configuration-settings]]
-- Adding & Managing Items
+- [[Adding & Managing Items|Adding-&-Managing-Items]]
 - [Creating Pages](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-pages) 
 - [Creating Browse Categories](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-browse-categories)
 - [Selecting & Formatting Widgets](https://exhibits.stanford.edu/exhibits-documentation/feature/selecting-formatting-widgets)
