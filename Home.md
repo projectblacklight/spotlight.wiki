@@ -1,31 +1,37 @@
 ## What is Spotlight?
 
-Spotlight is open source software that enables curators, librarians, and other content experts to easily build feature-rich websites that showcase collections and objects from a digital repository, uploaded items, or a combination of the two. Some institutions have found additional uses for Spotlight, such as:
-- A digital companion for a physical exhibit (especially useful after the physical exhibit is no longer available)
-- Highlighting the unique work of a department (such as library conservation, which also can assist with fundraising)
-- Classroom use by an instructor (where a published exhibit can be a collaborative work by students)
-- A catalog raisonné (advantageous for flexibility in adding newly digitized artworks over time, and a great alternative to the traditional/expensive print version)
+Spotlight is open-source software that enables curators, librarians, and other content experts to easily build feature-rich digital exhibits and collection-focused websites using materials from a digital repository, uploaded content, or a combination of both.
+
+Institutions use Spotlight in many ways, including:
+- As a digital companion to a physical exhibit (especially useful after the physical exhibit is no longer available)
+- To highlight the work of a department (such as library conservation, which also can assist with fundraising)
+- For classroom projects and student-curated exhibits (where a published exhibit can be a collaborative work by students)
+- To publish a catalog raisonné or other evolving scholarly resource (advantageous for flexibility in adding newly digitized artworks over time, and a great alternative to the traditional/expensive print version)
 - Creative uses abound!  
 
-Specifically, Spotlight is intended to be:
+Spotlight is designed to be:
 
-- **Full-featured** — Using Spotlight, a curator can produce a feature-rich website focusing on a digital collection, with curatorial descriptions and features, about pages, full metadata records for objects, and robust searching and browsing of the collection.
+- **Full-featured** — Curators can create rich exhibit sites that include interpretive content, custom pages, item-level metadata, and robust search and browse functionality.
 
-- **Self-service** — A Spotlight exhibit can be created by librarians, curators, archivists and others who are not web developers.
+- **Self-service** — Exhibits can be created and maintained by librarians, curators, archivists, and others without requiring web development expertise.
 
-- **Integrated** — Spotlight can interoperate directly with an institutional repository, enabling seamless population of the exhibit with digital objects and their metadata.
+- **Integrated** — Spotlight can connect directly with institutional repositories, enabling seamless inclusion of digital objects and metadata.
 
-- **Flexible** — Spotlight exhibits can vary greatly in size and complexity; the curator can customize an exhibit site appropriately for a given collection and the goals for presenting it.
+- **Flexible** — Exhibits can vary greatly in size, scope, and complexity, allowing creators to tailor sites to their collections and goals.
 
 ## Why Spotlight?
 
-Many institutions have a wide range of great digital collections and a range of ways collections can be publicized and/or made accessible to people. Most organizations have a general website, where it may be possible for staff like curators and librarians to create their own blog posts, news articles, and other simple pages.
+Many institutions manage significant digital collections but lack flexible, sustainable tools for showcasing them.
 
-Various institutions make it possible for curators and librarians to create a mini-exhibit on their website, and these may be possible for a non-developer to build, albeit with non-trivial effort. Functionality of a mini-exhibit can be limited, as it is typically not possible for a user to search or explore featured items. Further, to see complete metadata for an item, they have to leave the context of the exhibit.
+On one end of the spectrum, general institutional websites allow staff to publish blog posts or static pages. While useful, these formats typically do not support deep exploration of collection materials or integrated metadata display.
 
-At the other end of the spectrum, some institutions create dedicated digital collection websites that are very effective in highlighting the uniqueness and richness of some great collections. But these collection sites require a significant amount of time by a small development team over at least a few months to produce. While there may be great collections that deserve this sort of treatment, resources are not typically available to produce them very often. Recognition of this gap in options for truly showcasing digital collections in a cost-effective, on-going way, and the fact that many other institutions face the same challenge, is what motivated the development of Spotlight.
+Some institutions offer “mini-exhibit” functionality within their websites. These can be effective but often require substantial effort to build and may limit searching, browsing, or contextual display of item metadata.
 
-See [Spotlight History](https://exhibits.stanford.edu/exhibits-documentation/about/spotlight-history) for more information about the development of Spotlight.
+On the other end, fully custom digital collection sites can powerfully showcase materials, but they often require dedicated development resources and long timelines.
+
+Spotlight was developed to fill this gap: providing a cost-effective, sustainable way for institutions to create rich, searchable digital exhibits without requiring custom development for each project.
+
+See [Spotlight History](https://exhibits.stanford.edu/exhibits-documentation/about/spotlight-history) for more information about the platform's development.
 
 ## Spotlight Functional Overview
 
