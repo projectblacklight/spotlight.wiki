@@ -124,7 +124,7 @@ To add a IIIF manifest:
 1. Provide the manifest URL.
 2. Add it using the external resource workflow.
 
-Display behavior may vary depending on viewer configuration. If you encounter issues, consult your local administrator or technical team.
+Spotlight supports adding well-formed IIIF manifests from external repositories. However, IIIF display in Spotlight’s viewers can be inconsistent. Because behavior may vary, thorough testing is recommended before using IIIF manifests in production.
 
 ---
 
