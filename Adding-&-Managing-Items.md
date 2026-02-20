@@ -53,8 +53,6 @@ After being added, uploaded items:
 
 There are two primary ways to add non-repository items:
 
----
-
 ## Add a Single Item
 
 Use the **Upload item** tab to add items individually.
@@ -66,8 +64,6 @@ Use the **Upload item** tab to add items individually.
 By default, a small set of metadata fields is available (for example: title, description, attribution, date). If you have defined custom metadata fields for your exhibit, those fields will also appear here.
 
 While most fields are optional, providing a clear and descriptive title is strongly recommended.
-
----
 
 ## Add Multiple Items Using a CSV File
 
