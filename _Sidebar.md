@@ -1,5 +1,6 @@
 **About Spotlight**
 - [What is Spotlight?](https://github.com/sul-dlss/spotlight/wiki)
+- [Connect With Us](https://wiki.lyrasis.org/display/SPOTLIGHT/Connect+With+Us)
 - [Exhibit Creator Release Notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
 
 **Configuration**
