@@ -4,6 +4,9 @@
 - [Exhibit Creator Release Notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
 
 **Getting Started**
+- [[Quick Start Guide|Quick-Start-Guide]]
+- [[Basic Digital Archive Site|Case-Study:-basic-digital-archive]]
+- [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
 
 **Configuration**
 - [[Installation|Installation]]
@@ -19,8 +22,6 @@
 - [[Adding New Navigation Menu Items|Adding new navigation menu items]]
 
 **Building an Exhibit**
-- [[Quick Start Guide|Quick-Start-Guide]]
-  - [[Basic Digital Archive Site|Case-Study:-basic-digital-archive]]
 - [[Configuration Settings|Configuration-settings]]
 - [[Adding & Managing Items|Adding-&-Managing-Items]]
 - [Creating Pages](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-pages) 
