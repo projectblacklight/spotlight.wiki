@@ -5,7 +5,7 @@
 
 **Getting Started**
 - [[Quick Start Guide|Quick-Start-Guide]]
-- [[Basic Digital Archive Site|Case-Study:-basic-digital-archive]]
+- [[Setting Up a Basic Exhibit|Case-Study:-basic-digital-archive]]
 - [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
 
 **Configuration**
