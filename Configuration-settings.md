@@ -2,7 +2,11 @@
 
 The Configuration section of your exhibit consists of several pages where you manage the most important aspects of the exhibit site, including the exhibit title, subtitle, appearance, and the team of users authorized to help build it. To configure settings for an exhibit, you must be logged in as a user with admin privileges.
 
-[[ _TOC_ ]]
+- [General](#general)
+- [Appearance](#appearance)
+- [Users](#users)
+- [Metadata](#metadata)
+- [Search](#search)
 
 ## General
 
