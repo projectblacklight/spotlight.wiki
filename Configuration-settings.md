@@ -68,9 +68,7 @@ You can replace the site masthead image at any time by repeating the steps above
 
 ### Site thumbnail
 
-The site thumbnail image is a small image used as a preview of your exhibit on Twitter Cards associated with your exhibit website, such as when a Tweet that includes your exhibit URL is either expanded in the timeline or viewed on the Tweet’s individual permalink page.
-
-The site thumbnail might also be used for other purposes, depending on how Spotlight is implemented at your institution.
+The site thumbnail is used to feature your exhibit on the exhibits landing page. It is also used as a preview of your exhibit on social media associated with your exhibit website, such as when a social media post that includes your exhibit URL is either expanded in the timeline or viewed on the social media post's individual permalink page.
 
 To create a site thumbnail:
 
@@ -103,7 +101,7 @@ Spotlight exhibits can be built by a team of curators. The "Users" page enables 
 
 1. Select **Add a new user**.
 2. Enter the username of the person you want to add. This is most likely the person's email address but depends on how Spotlight is implemented at your institution.
-3. Select a role for the new user. If you assign the role of "Admin" to the user, that user will be able to perform any administrative or curatorial action on the site, including creating other users. If you assign the role of "Curator" to the new user, that user will be able to modify the settings on all of the Curation pages and be able to add and edit exhibit content, but won't have access to any of the Administration settings.
+3. Select a role for the new user. If you assign the role of "Admin" to the user, that user will be able to perform any configuration or curatorial action on the site, including creating other users. If you assign the role of "Curator" to the new user, that user will be able to modify the settings on all of the Curation pages and be able to add and edit exhibit content, but won't have access to any of the Configuration settings.
 4. Click **Save changes**. The new user will now be authorized to sign in to your exhibit.
 
 A user with the role of "Admin" can edit an existing user to update that user's role or to remove that user from the exhibit team. To edit an existing user, click the pencil icon under "Actions."
@@ -142,6 +140,8 @@ If your exhibit site displays a search box, you can give end-users the additiona
 
 By default, a sidebar containing search facets is displayed on the homepage and search result pages of your exhibit website. The Facets tab enables you to control which facets to display in the sidebar, the order in which they are shown, and the labels that are used for each. Uncheck a facet to hide it from the sidebar, click a facet field name to edit its display label, and drag and drop facets to change their order in the sidebar.
 
+You can choose whether to have your facets sorted by Frequency (most frequently used value at the top of the list and least frequently used value at the bottom of the list) or Value (alphabetical, numerical, or date order). To the far right of each facet, you'll see the word Options and an arrow. Click on either of these to expand the facet information and choose whether you'd like that facet sorted by Frequency or Value. Don't forget to scroll to the bottom of the page and click Save changes.
+
 To hide the facet sidebar from the homepage, edit the homepage, select the Options tab, and uncheck the **Show sidebar** option. Click **Save changes** to save the update and leave edit mode.
 
 ### Results
@@ -150,7 +150,7 @@ Search result pages are displayed in response to a search performed by the user 
 
 By default, all result page types (different page layouts of the result items) are available to the user. However, you can hide one or more page types by deselecting the **Result page types** checkbox associated with a page type. You might, for example, want to hide all result page types except "Gallery" to emphasize the visual aspect of your exhibit. 
 
-By default, 10 items are displayed on each page of the search results. To show more items per page by default (the user can always select a different option from the results page), choose one of the other **Default per page** options.
+By default, 12 items are displayed on each page of the search results. To show more items per page by default (the user can always select a different option from the results page), choose one of the other **Default per page** options.
 
 #### Sort fields
 
