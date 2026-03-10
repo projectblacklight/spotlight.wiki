@@ -1,3 +1,4 @@
+[[ _TOC_ ]]
 <img align="right" width="169" alt="Configuration main menu options" src="https://cloud.githubusercontent.com/assets/111218/11411971/a0c246aa-938b-11e5-8747-656b779b8016.png">
 
 The Configuration section of your exhibit consists of several pages where you manage the most important aspects of the exhibit site, including the exhibit title, subtitle, appearance, and the team of users authorized to help build it. To configure settings for an exhibit, you must be logged in as a user with admin privileges.
