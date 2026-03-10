@@ -1,9 +1,9 @@
-**About Spotlight** - for newcomers
+**About Spotlight** - for Newcomers
 - [What is Spotlight?](https://github.com/sul-dlss/spotlight/wiki)
 - [Connect With Us](https://wiki.lyrasis.org/display/SPOTLIGHT/Connect+With+Us)
 - [Exhibit Creator Release Notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
 
-**Configuration** - for developers
+**Configuration** - for Developers
 - [[Installation|Installation]]
 - [[User Roles|User roles]]
 - [[Blacklight|Blacklight]]
@@ -17,11 +17,11 @@
 - [[Adding New Navigation Menu Items|Adding new navigation menu items]]
 - [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
 
-**Working with Curators** - for service managers
+**Working with Curators** - for Service Managers
 - [[Quick Start Guide|Quick-Start-Guide]]
 - [[Setting Up a Basic Exhibit|https://github.com/projectblacklight/spotlight/wiki/Setting-up-a-basic-exhibit]]
 
-**Building an Exhibit** - for creators
+**Building an Exhibit** - for Creators
 - [[Configuration Settings|Configuration-settings]]
 - [[Adding & Managing Items|Adding-&-Managing-Items]]
 - [Creating Pages](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-pages) 
