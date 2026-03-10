@@ -15,6 +15,7 @@
 - [[Configure S3 Data Storage|Configure S3 data storage]]
 - [[Translations and Internationalization|Translations]]
 - [[Adding New Navigation Menu Items|Adding new navigation menu items]]
+- [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
 
 **Getting Started**
 - [[Quick Start Guide|Quick-Start-Guide]]
@@ -30,7 +31,6 @@
 - [Using Exhibit Item Widgets](https://exhibits.stanford.edu/exhibits-documentation/feature/using-exhibit-item-widgets)
 - [Bulk Actions](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-actions)
 - [Bulk Updates](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-updates)
-- [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
 
 **Spotlight in Action**
 - [[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
