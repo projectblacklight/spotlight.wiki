@@ -2,6 +2,8 @@
 - [What is Spotlight?](https://github.com/sul-dlss/spotlight/wiki)
 - [Connect With Us](https://wiki.lyrasis.org/display/SPOTLIGHT/Connect+With+Us)
 - [Exhibit Creator Release Notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
+- [[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
+- [[Examples & Demos|Examples-and-demos]]
 
 **Configuration** - for Developers
 - [[Installation|Installation]]
@@ -31,7 +33,3 @@
 - [Using Exhibit Item Widgets](https://exhibits.stanford.edu/exhibits-documentation/feature/using-exhibit-item-widgets)
 - [Bulk Actions](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-actions)
 - [Bulk Updates](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-updates)
-
-**Spotlight in Action**
-- [[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
-- [[Examples & Demos|Examples-and-demos]]
