@@ -20,14 +20,14 @@ The "Basic settings" tab enables you to describe the most fundamental aspects of
   <dt>Title</dt>
   <dd>Every exhibit must have a title. The title is displayed as a large heading in the exhibit site masthead.</dd>
 
-  <dt>Subtitle</dt>
-  <dd>The subtitle is displayed directly beneath the exhibit title. A subtitle is optional, however creating a subtitle creates more screen real estate for you masthead. [Optional]</dd> 
+  <dt>Subtitle (Optional)</dt>
+  <dd>The subtitle is displayed directly beneath the exhibit title. A subtitle is optional, however creating a subtitle creates more screen real estate for you masthead.</dd> 
 
-  <dt>Description</dt>
-  <dd>A short description of the exhibit. The description is not displayed within the exhibit itself, but is used for the exhibit card on the exhibits landing page. Adjust the length of the exhibit description so that all text is displayed when mousing over the exhibit card. [Optional]</dd>
+  <dt>Description (Optional: depends upon institutional policy)</dt>
+  <dd>A short description of the exhibit. The description is not displayed within the exhibit itself, but is used for the exhibit card on the exhibits landing page. Adjust the length of the exhibit description so that all text is displayed when mousing over the exhibit card.</dd>
 
-  <dt>Contact emails</dt>
-  <dd><p>If you add at least one email address as a contact, a link labeled "Feedback" is displayed in the very top right of your exhibit. This link displays a form by which users can ask questions or send feedback about the exhibit. Each contact you add will be sent a one-time confirmation email; after confirmation, each contact will receive a copy of any feedback sent by an exhibit user via the Feedback form. [Optional]</p>
+  <dt>Contact emails (Optional: depends upon institutional policy)</dt>
+  <dd><p>If you add at least one email address as a contact, a link labeled "Feedback" is displayed in the very top right of your exhibit. This link displays a form by which users can ask questions or send feedback about the exhibit. Each contact you add will be sent a one-time confirmation email; after confirmation, each contact will receive a copy of any feedback sent by an exhibit user via the Feedback form.</p>
 
   <p>To add additional contacts, click the plus icon in an existing contact entry.</p>
   </dd>
