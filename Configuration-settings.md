@@ -30,6 +30,13 @@ The "Basic settings" tab enables you to describe the most fundamental aspects of
   <dd>An exhibit is not accessible to end-users until it is published. Exhibit admin and curator users, however, can view and edit an unpublished exhibit. A common scenario, therefore, is for an exhibit administrator to leave the Published checkbox unchecked until the exhibit has been configured and built out to a state where it is ready to viewed by the public.</dd>
 </dl>
 
+### Languages
+The Languages tab is used to make your exhibit multilingual. When you make your exhibit multilingual, exhibit visitors can use a locale menu in the top bar of the exhibit website to select an alternative language with which to view your exhibit. There are two steps to making your exhibit multilingual: first, choosing a language to add to your exhibit, and second, providing translations of your exhibit UI labels and content in that language.
+
+To add an available language to your exhibit, select the language from the Language menu and then select Add language. The selected language is added to the list of languages in the Current Languages section of the page. By default, added languages are not available to exhibit visitors. They are, however, available for translations to be provided by exhibit administrators and curators on the Curation > Translations page. When an exhibit administrator decides the exhibit has been sufficiently translated to a given language, the administrator can select the Public checkbox for that language. The language is then available in the locale menu so visitors of the exhibit can view the exhibit in that language.
+
+For more information about general strategy and considerations for making your exhibit multilingual, see the [Multilingual Exhibits page](https://exhibits.stanford.edu/exhibits-documentation/about/multilingual-exhibits).
+
 ### Import data
 
 This tab enables you to specify an exhibit JSON file (produced via a Spotlight exhibit's **Export data** action) to use as source data for current exhibit. This action will import all data that was previously exported from an exhibit, including administration and curation settings, browse categories, and curated page content.
