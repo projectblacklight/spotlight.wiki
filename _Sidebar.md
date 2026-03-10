@@ -3,11 +3,6 @@
 - [Connect With Us](https://wiki.lyrasis.org/display/SPOTLIGHT/Connect+With+Us)
 - [Exhibit Creator Release Notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
 
-**Getting Started**
-- [[Quick Start Guide|Quick-Start-Guide]]
-- [[Setting Up a Basic Exhibit|https://github.com/projectblacklight/spotlight/wiki/Setting-up-a-basic-exhibit]]
-- [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
-
 **Configuration**
 - [[Installation|Installation]]
 - [[User Roles|User roles]]
@@ -21,6 +16,10 @@
 - [[Translations and Internationalization|Translations]]
 - [[Adding New Navigation Menu Items|Adding new navigation menu items]]
 
+**Getting Started**
+- [[Quick Start Guide|Quick-Start-Guide]]
+- [[Setting Up a Basic Exhibit|https://github.com/projectblacklight/spotlight/wiki/Setting-up-a-basic-exhibit]]
+
 **Building an Exhibit**
 - [[Configuration Settings|Configuration-settings]]
 - [[Adding & Managing Items|Adding-&-Managing-Items]]
@@ -31,6 +30,7 @@
 - [Using Exhibit Item Widgets](https://exhibits.stanford.edu/exhibits-documentation/feature/using-exhibit-item-widgets)
 - [Bulk Actions](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-actions)
 - [Bulk Updates](https://exhibits.stanford.edu/exhibits-documentation/feature/bulk-updates)
+- [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
 
 **Spotlight in Action**
 - [[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
