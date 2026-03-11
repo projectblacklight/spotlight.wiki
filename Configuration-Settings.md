@@ -21,7 +21,7 @@ The "Basic settings" tab enables you to describe the most fundamental aspects of
   <dd>Every exhibit must have a title. The title is displayed as a large heading in the exhibit site masthead.</dd>
 
   <dt>Subtitle (Optional)</dt>
-  <dd>The subtitle is displayed directly beneath the exhibit title. A subtitle is optional, however creating a subtitle creates more screen real estate for you masthead.</dd> 
+  <dd>The subtitle is displayed directly beneath the exhibit title. A subtitle is optional, however creating a subtitle creates more screen real estate for your masthead.</dd> 
 
   <dt>Description (Optional: depends upon institutional policy)</dt>
   <dd>A short description of the exhibit. The description is not displayed within the exhibit itself, but is used for the exhibit card on the exhibits landing page. Adjust the length of the exhibit description so that all text is displayed when mousing over the exhibit card.</dd>
