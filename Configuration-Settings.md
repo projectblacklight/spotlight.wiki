@@ -112,7 +112,7 @@ Spotlight exhibits can be built by a team of curators. The "Users" page enables 
 
 A user with the role of "Admin" can edit an existing user to update that user's role or to remove that user from the exhibit team. To edit an existing user, click the pencil icon under "Actions."
 
-An exhibit admin can also add a user with the role of "Viewer." This enables the user to log in and view an unpublished exhibit. The "Viewer" role is particularly valuable when there are important stakeholders who might have a role in reviewing or approving exhibit content.
+An exhibit admin can also add a user with the role of "Viewer." This enables the user to log in and view an unpublished exhibit. The "Viewer" role is particularly valuable when there are important stakeholders who might have a say in reviewing or approving exhibit content.
 
 ## Metadata
 
