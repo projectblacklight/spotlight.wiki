@@ -45,11 +45,15 @@ For more information about general strategy and considerations for making your e
 
 ### Import data
 
+Please refer to this [Github ticket](https://github.com/projectblacklight/spotlight/issues/3641) for the current state of export and import before attempting to use it.
+
 This tab enables you to specify an exhibit JSON file (produced via a Spotlight exhibit's **Export data** action) to use as source data for current exhibit. This action will import all data that was previously exported from an exhibit, including administration and curation settings, browse categories, and curated page content.
 
 You could use this action, for example, to initially populate a fresh exhibit that is based on an existing exhibit, and then customize and add new content to the fresh exhibit. If you have used **Export data** to save backups or snapshots of an exhibit, you could also use this action to restore that exhibit to a previous state.
 
 ### Export data
+
+Please refer to this [Github ticket](https://github.com/projectblacklight/spotlight/issues/3641) for the current state of export and import before attempting to use it.
 
 The "Export data" tab enables you to save your current exhibit data, including the administration and curation settings, browse category definitions, and curated page content, to a JSON file. This human-readable file could be used as a backup or snapshot of the exhibit data, or as the starting point of a new exhibit (e.g., used as the source file in the **Import data** action in the new exhibit).
 
