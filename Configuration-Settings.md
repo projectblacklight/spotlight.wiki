@@ -107,12 +107,10 @@ Spotlight exhibits can be built by a team of curators. The "Users" page enables 
 
 1. Select **Add a new user**.
 2. Enter the username of the person you want to add. This is most likely the person's email address but depends on how Spotlight is implemented at your institution.
-3. Select a role for the new user. If you assign the role of "Admin" to the user, that user will be able to perform any configuration or curatorial action on the site, including creating other users. If you assign the role of "Curator" to the new user, that user will be able to modify the settings on all of the Curation pages and be able to add and edit exhibit content, but won't have access to any of the Configuration settings.
+3. Select a role for the new user. If you assign the role of "Admin" to the user, that user will be able to perform any configuration or curatorial action on the site, including creating other users. If you assign the role of "Curator" to the new user, that user will be able to modify the settings on all of the Curation pages and be able to add and edit exhibit content, but won't have access to any of the Configuration settings. If you assign the role of "Viewer" to the new user, that user will be able to view the exhibit in its unpublished state, but they won't be able to make any changes.
 4. Click **Save changes**. The new user will now be authorized to sign in to your exhibit.
 
 A user with the role of "Admin" can edit an existing user to update that user's role or to remove that user from the exhibit team. To edit an existing user, click the pencil icon under "Actions."
-
-An exhibit admin can also add a user with the role of "Viewer." This enables the user to log in and view an unpublished exhibit. The "Viewer" role is particularly valuable when there are important stakeholders who might have a say in reviewing or approving exhibit content.
 
 ## Metadata
 
