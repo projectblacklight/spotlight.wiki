@@ -24,7 +24,7 @@
 - [[Setting Up a Basic Exhibit|https://github.com/projectblacklight/spotlight/wiki/Setting-up-a-basic-exhibit]]
 
 **Building an Exhibit** - for Creators
-- [[Configuration Settings|Configuration-settings]]
+- [[Configuring Settings|Configuring-settings]]
 - [[Adding & Managing Items|Adding-&-Managing-Items]]
 - [Creating Pages](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-pages) 
 - [Creating Browse Categories](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-browse-categories)
