@@ -3,7 +3,7 @@
 - [Connect With Us](https://wiki.lyrasis.org/display/SPOTLIGHT/Connect+With+Us)
 - [Exhibit Creator Release Notes](https://github.com/projectblacklight/spotlight/wiki/Exhibit-creator-release-notes)
 - [[Institutional Spotlight Sites|https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites]]
-- [[Examples & Demos|Examples-and-demos]]
+- [[Examples & Demos|Examples & Demos]]
 
 **Configuration** - for Developers
 - [[Installation|Installation]]
