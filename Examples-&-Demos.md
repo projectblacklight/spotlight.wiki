@@ -1,6 +1,6 @@
 ### Release Videos
 - [Spotlight Community Demo - March 2025](https://www.youtube.com/watch?v=8oLzXYl9zZY&list=PLrOZtzLTYPJdyzbZLzOrNxhsbexVySsQb&index=18&t=1s)
-  - This Spotlight Community demo highlights the user-facing and exhibit creator-facing changes to Spotlight that affect all users of the newly-released Spotlight version 5. Please note, some of these improvements were added to Spotlight version 4. This work was conducted by a team at Stanford Libraries from September 2024 through February 2025.
+  - This demo highlights the user-facing and exhibit creator-facing changes to Spotlight that affect all users of the newly-released Spotlight version 5. Please note, some of these improvements were added to Spotlight version 4. This work was conducted by a team at Stanford Libraries from September 2024 through February 2025.
 
 ### Demo Videos
 
