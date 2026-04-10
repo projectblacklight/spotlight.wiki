@@ -38,3 +38,5 @@ See [Spotlight History](https://exhibits.stanford.edu/exhibits-documentation/abo
 Spotlight is a plug-in for [Blacklight](https://github.com/projectblacklight/blacklight), an open source, Ruby on Rails Engine that provides a basic discovery interface for searching an Apache Solr index.
 
 ![spotlight-stack-diagram](https://cloud.githubusercontent.com/assets/96776/6835506/729b07b6-d2f8-11e4-9482-3120f96b3206.png)
+
+Like most Rails applications a Spotlight application is backed by a relational database for data persistence. In addition, Solr is used to index metadata for search and browse functionality provided by [Blacklight](https://github.com/projectblacklight/blacklight). More information about Solr can be found on [the Blacklight wiki](https://github.com/projectblacklight/blacklight/wiki/Solr-Configuration). There are multiple ways of adding resources to Spotlight, including the option to add a custom indexing pipeline to connect a local repository to your Spotlight application. See the [Resource Scenarios wiki page](https://github.com/projectblacklight/spotlight/wiki/Resource-Scenarios) for more information about adding resources to a Spotlight application.
