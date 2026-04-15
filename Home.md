@@ -6,6 +6,7 @@ Institutions use Spotlight in many ways, including:
 - As a digital companion to a physical exhibit
 - To highlight the work of a department
 - For classroom projects and student-curated exhibits
+- To document recurring conferences
 - To publish a catalog raisonné or other evolving scholarly resource
 - Creative uses abound!  
 
