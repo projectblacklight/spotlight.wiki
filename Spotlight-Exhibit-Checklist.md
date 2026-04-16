@@ -1,5 +1,3 @@
-## **Spotlight Exhibit Checklist**
-
 *This checklist outlines the key tasks for creating and maintaining a Spotlight exhibit, organized by lifecycle phase from planning through launch and ongoing stewardship.*
 
 ### **Plan Your Exhibit**
