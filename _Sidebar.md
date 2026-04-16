@@ -21,8 +21,7 @@
 - [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
 
 **Working with Curators** - for Service Managers
-- [[Quick Start Guide|Quick-Start-Guide]]
-- [[Setting Up a Basic Exhibit|https://github.com/projectblacklight/spotlight/wiki/Setting-up-a-basic-exhibit]]
+- [[Your First Spotlight Exhibit: A Quick Start Guide|Your-First-Spotlight-Exhibit:-A-Quick-Start-Guide]]
 
 **Building an Exhibit** - for Creators
 - [[Configuring Settings|Configuring-settings]]
