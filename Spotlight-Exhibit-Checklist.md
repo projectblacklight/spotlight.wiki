@@ -28,10 +28,10 @@
 - [ ] Confirm title and URL  
 - [ ] Add a short exhibit description and optionally a subtitle  
 - [ ] If using search:   
-      - [ ] Upload or import items  
-      - [ ] Review how metadata displays  
-      - [ ] Turn off unnecessary metadata fields  
-      - [ ] Simplify search facets
+  - [ ] Upload or import items  
+  - [ ] Review how metadata displays  
+  - [ ] Turn off unnecessary metadata fields  
+  - [ ] Simplify search facets
 
 ### **Build Your Exhibit**
 
@@ -41,10 +41,10 @@
 - [ ] Create Feature pages for key themes  
 - [ ] Add images, text, and item displays  
 - [ ] Apply basic accessibility:  
-      - [ ] Headings structured correctly  
-      - [ ] Alt text for images  
-      - [ ] Accessible embedded media  
-      - [ ] Descriptive links
+  - [ ] Headings structured correctly  
+  - [ ] Alt text for images  
+  - [ ] Accessible embedded media  
+  - [ ] Descriptive links
 
 ### **Review Before Publishing**
 
@@ -53,15 +53,15 @@
 - [ ] Check Browse categories (labels \+ images)  
 - [ ] Ensure About page includes contact  
 - [ ] Review accessibility:  
-      - [ ] No skipped heading levels  
-      - [ ] Alt text present  
-      - [ ] Accessible embedded media  
-      - [ ] Descriptive links  
-      - [ ] Exhibit description displays fully on the exhibits landing page  
+  - [ ] No skipped heading levels  
+  - [ ] Alt text present  
+  - [ ] Accessible embedded media  
+  - [ ] Descriptive links  
+  - [ ] Exhibit description displays fully on the exhibits landing page  
 - [ ] Check configuration:  
-      - [ ] Masthead enabled  
-      - [ ] Unneeded facets/fields hidden  
-      - [ ] Navigation pages published
+  - [ ] Masthead enabled  
+  - [ ] Unneeded facets/fields hidden  
+  - [ ] Navigation pages published
 
 ### **Publish & Promote**
 
@@ -69,9 +69,9 @@
 - [ ] Address feedback  
 - [ ] Publish exhibit  
 - [ ] Share via:  
-      - [ ] Blog or announcement  
-      - [ ] Email lists or newsletters  
-      - [ ] Social media  
+  - [ ] Blog or announcement  
+  - [ ] Email lists or newsletters  
+  - [ ] Social media  
 - [ ] Use a persistent/stable URL  
 - [ ] Create a catalog record for the exhibit (if applicable)
 
