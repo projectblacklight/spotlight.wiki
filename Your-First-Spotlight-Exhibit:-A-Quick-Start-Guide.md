@@ -15,7 +15,7 @@ Ask yourself:
 
 You don't need perfect answers, but having rough ones will guide every decision you make in the steps ahead.
 
-**Tip:** Browse a few published [Spotlight exhibits at other institutions](https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites) before you start building your own. Notice what draws you in, what page structures feel intuitive, and what you'd want to replicate.
+> **Tip:** Browse a few published [Spotlight exhibits at other institutions](https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites) before you start building your own. Notice what draws you in, what page structures feel intuitive, and what you'd want to replicate.
 
 ## **Step 1: Understand Your Content**
 
