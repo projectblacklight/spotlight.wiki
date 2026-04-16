@@ -22,6 +22,7 @@
 
 **Working with Curators** - for Service Managers
 - [[Your First Spotlight Exhibit: A Quick Start Guide|Your-First-Spotlight-Exhibit:-A-Quick-Start-Guide]]
+- [[Spotlight Exhibit Checklist|Spotlight-Exhibit-Checklist]]
 
 **Building an Exhibit** - for Creators
 - [[Configuring Settings|Configuring-settings]]
