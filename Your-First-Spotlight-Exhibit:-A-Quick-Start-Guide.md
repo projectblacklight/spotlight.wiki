@@ -155,7 +155,7 @@ Before you publish, check your exhibit against this list:
 - [ ] Masthead image is enabled in settings  
 - [ ] Contact email is set and reaches an active inbox
 
-**Tip:** You can preview your exhibit exactly as it will appear to visitors at any time during building — you don't need to publish it to see how it looks.
+> **Tip:** You can preview your exhibit exactly as it will appear to visitors at any time during building — you don't need to publish it to see how it looks.
 
 ## **Step 6: Request a Review and Publish**
 
