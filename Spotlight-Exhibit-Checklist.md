@@ -16,9 +16,9 @@
 - [ ] Create a list of items to include  
 - [ ] Confirm items have basic metadata (title, date, description, etc.)  
 - [ ] Gather images for:  
-      - [ ] Masthead  
-      - [ ] Home page  
-      - [ ] Browse categories (if applicable)  
+  - [ ] Masthead  
+  - [ ] Home page  
+  - [ ] Browse categories (if applicable)  
 - [ ] Outline your narrative (themes, sections, story arc)  
 - [ ] Draft initial exhibit text
 
