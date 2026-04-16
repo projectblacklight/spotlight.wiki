@@ -1,5 +1,3 @@
-# **Your First Spotlight Exhibit: A Quick Start Guide**
-
 *This guide walks you through the process of building and launching your first Spotlight exhibit, from initial concept to public launch. It assumes Spotlight is already installed at your institution and that you have access to an administrator or service contact who can help create your exhibit site.*
 
 ## **Before You Begin**
