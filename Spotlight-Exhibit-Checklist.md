@@ -15,7 +15,7 @@
 
 - [ ] Create a list of items to include  
 - [ ] Confirm items have basic metadata (title, date, description, etc.)  
-- [ ] Gather images for:  
+- Gather images for:  
   - [ ] Masthead  
   - [ ] Home page  
   - [ ] Browse categories (if applicable)  
@@ -27,7 +27,7 @@
 - [ ] Create exhibit site (likely done by Spotlight admin or service team)  
 - [ ] Confirm title and URL  
 - [ ] Add a short exhibit description and optionally a subtitle  
-- [ ] If using search:   
+- If using search:   
   - [ ] Upload or import items  
   - [ ] Review how metadata displays  
   - [ ] Turn off unnecessary metadata fields  
