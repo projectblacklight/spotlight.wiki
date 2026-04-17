@@ -20,11 +20,9 @@
 - [[Adding New Navigation Menu Items|Adding new navigation menu items]]
 - [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
 
-**Working with Curators** - for Service Managers
+**Building an Exhibit** - for Creators
 - [[Your First Spotlight Exhibit: A Quick Start Guide|Your-First-Spotlight-Exhibit:-A-Quick-Start-Guide]]
 - [[Spotlight Exhibit Checklist|Spotlight-Exhibit-Checklist]]
-
-**Building an Exhibit** - for Creators
 - [[Configuring Settings|Configuring-settings]]
 - [[Adding & Managing Items|Adding-&-Managing-Items]]
 - [Creating Pages](https://exhibits.stanford.edu/exhibits-documentation/feature/creating-managing-pages) 
