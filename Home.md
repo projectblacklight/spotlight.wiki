@@ -38,7 +38,7 @@ See [Spotlight History](https://exhibits.stanford.edu/exhibits-documentation/abo
 We strive to meet [WCAG 2 level AA guidelines](https://www.w3.org/WAI/WCAG2AA-Conformance) for the core Spotlight code. Please be aware that your accessibility compliance may vary for your local implementation, depending upon:
 * How you have chosen to customize your instance of Spotlight
 * The accessibility compliance of your local integrations, e.g. if you have a custom viewer for digitized content, etc.
-* How attentive you are to enforcing accessibility requirements for embedded content, e.g. YouTube embeds, etc.  
+* How attentive you are to enforcing accessibility requirements for each published exhibit, such as alternative text, good heading and link hygiene, embedded content (e.g. YouTube embeds), etc.  
 
 ## Spotlight Functional Overview
 
