@@ -10,6 +10,7 @@
 - [[Installation|Installation]]
 - [[User Roles|User roles]]
 - [[Blacklight|Blacklight]]
+- [[Common Workflows for Adding Items to Spotlight|Common-Workflows-for-Adding-Items-to-Spotlight]]
 - [[Page Widgets|Page-widgets]]
 - [[Resource Scenarios|Resource-Scenarios]]
 - [[Image Sizes|Image-Sizes]]
