@@ -34,6 +34,12 @@ Spotlight was developed to fill this gap: providing a cost-effective, sustainabl
 
 See [Spotlight History](https://exhibits.stanford.edu/exhibits-documentation/about/spotlight-history) for more information about the platform's development.
 
+## Spotlight Accessibility
+We strive to meet [WCAG 2 level AA guidelines](https://www.w3.org/WAI/WCAG2AA-Conformance) for the core Spotlight code. Please be aware that your accessibility compliance may vary for your local implementation, depending upon:
+* How you have chosen to customize your instance of Spotlight
+* The accessibility compliance of your local integrations, e.g. if you have a custom viewer for digitized content, etc.
+* How attentive you are to enforcing accessibility requirements for embedded content, e.g. YouTube embeds, etc.  
+
 ## Spotlight Functional Overview
 
 Spotlight is a plug-in for [Blacklight](https://github.com/projectblacklight/blacklight), an open source, Ruby on Rails Engine that provides a basic discovery interface for searching an Apache Solr index.
