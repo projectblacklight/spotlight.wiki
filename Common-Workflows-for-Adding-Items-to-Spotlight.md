@@ -13,7 +13,7 @@ This provides a small set of example items so you can:
 
 ## 1. Manual Item Creation (No Repository Integration)
 
-**Examples:** Cornell  
+**Examples:** [Cornell](https://wiki.lyrasis.org/display/SPOTLIGHT/Cornell)  
 
 ### Overview
 Items are created directly within Spotlight by curators, either one at a time or in bulk using a CSV file.
@@ -36,7 +36,7 @@ Items are created directly within Spotlight by curators, either one at a time or
 
 ## 2. Repository Integration with Direct Identifier-Based Ingest
 
-**Examples:** Stanford  
+**Examples:** [Stanford](https://wiki.lyrasis.org/display/SPOTLIGHT/Stanford)  
 
 ### Overview
 Items are pulled into Spotlight directly from a single repository using unique identifiers, with metadata mapped for display and faceting.
@@ -59,7 +59,7 @@ Items are pulled into Spotlight directly from a single repository using unique i
 
 ## 3. Aggregated Metadata Pipeline (Multi-System Harvesting)
 
-**Examples:** Harvard  
+**Examples:** [Harvard](https://wiki.lyrasis.org/display/SPOTLIGHT/Harvard)  
 
 ### Overview
 Metadata is aggregated from multiple source systems, transformed into a common schema, and harvested into Spotlight.
@@ -83,7 +83,7 @@ Metadata is aggregated from multiple source systems, transformed into a common s
 
 ## 4. IIIF-Based Collection Ingest with External Metadata
 
-**Examples:** Princeton  
+**Examples:** [Princeton](https://wiki.lyrasis.org/display/SPOTLIGHT/Princeton)  
 
 ### Overview
 A IIIF manifest defines the set of items in an exhibit, while metadata is retrieved separately from a repository endpoint and mapped into Spotlight.
@@ -107,7 +107,7 @@ A IIIF manifest defines the set of items in an exhibit, while metadata is retrie
 
 ## 5. Hybrid Approaches
 
-**Examples:** Harvard, Princeton, Stanford  
+**Examples:** [Harvard](https://wiki.lyrasis.org/display/SPOTLIGHT/Harvard), [Princeton](https://wiki.lyrasis.org/display/SPOTLIGHT/Princeton), [Stanford](https://wiki.lyrasis.org/display/SPOTLIGHT/Stanford)  
 
 Many institutions combine approaches depending on the exhibit.
 
