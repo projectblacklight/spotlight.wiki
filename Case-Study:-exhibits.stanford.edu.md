@@ -1,3 +1,5 @@
+**_Please note this Stanford case study is a snapshot in time from 2018. Some processes listed below have since changed._**
+
 In deciding how to deploy our Spotlight applications, we decided to deploy each exhibit instance as a separate application mounted as sub-URIs on our exhibit host. This provides us with the most flexibility to provide exhibit-specific functionality, rolling updates to those exhibits, and a strong degree of isolation between the exhibits. For the first round of exhibits, these features were especially valuable in allowing us to be responsive to the needs of our curators.
 
 Alternative approaches (and what we may migrate to later, should strong common patterns emerge) include:
