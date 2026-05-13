@@ -11,7 +11,9 @@ Ask yourself:
 * **What materials are you working with?** Are your items already digitized and described? Are there any rights or access restrictions?  
 * **What does success look like?** A course supplement? A launch tied to a physical exhibit? An ongoing collection showcase?
 
-You don't need perfect answers, but having rough ones will guide every decision you make in the steps ahead.
+You don't need perfect answers, but having rough ones will guide every decision you make in the steps ahead. 
+
+Accessibility should be considered throughout the exhibit-building process, not just before publication. Spotlight strives to meet WCAG 2.0 Level AA guidelines in its core codebase. However, overall accessibility depends on how Spotlight is implemented locally and how exhibit content is created.
 
 > **Tip:** Browse a few published [Spotlight exhibits at other institutions](https://wiki.lyrasis.org/display/SPOTLIGHT/Institutional+Spotlight+Sites) before you start building your own. Notice what draws you in, what page structures feel intuitive, and what you'd want to replicate.
 
@@ -109,7 +111,7 @@ If using item-level search, create Browse categories to help visitors explore yo
 
 Write and add your narrative content. A few guidelines as you build:
 
-* **Use proper heading hierarchy.** The page title is always H1. Use H2 for major sections, H3 for subsections. Don't skip levels.  
+* **Use proper heading hierarchy.** The page title is always H1. Use H2 for major sections, H3 for subsections. Don't skip levels. Break long pages into sections with clear headings to improve readability and navigation.  
 * **Write descriptive link text.** "Browse the photograph collection" rather than "click here" or exposed URLs.  
 * **Keep bold and italics minimal.** Use headings and plain language to convey structure and emphasis instead.  
 * **Add alternative text to images.** Describe what's in the image meaningfully, not just its filename. Page context is key in writing good alternative text.
@@ -141,7 +143,7 @@ Before you publish, check your exhibit against this list:
 - [ ] Heading hierarchy is correct on all pages (no skipped levels)  
 - [ ] All images have meaningful alternative text  
 - [ ] Link text is descriptive (no "click here" or exposed URLs)  
-- [ ] Bold and italics are used sparingly, not as substitutes for headings  
+- [ ] Bold and italics are used sparingly and not as substitutes for headings  
 - [ ] Any embedded files (PDFs, video, audio) are accessible  
 - [ ] Exhibit description displays fully on the exhibits landing page
 
