@@ -35,10 +35,21 @@ Spotlight was developed to fill this gap: providing a cost-effective, sustainabl
 See [Spotlight History](https://exhibits.stanford.edu/exhibits-documentation/about/spotlight-history) for more information about the platform's development.
 
 ## Spotlight Accessibility
-We strive to meet [WCAG 2 level AA guidelines](https://www.w3.org/WAI/WCAG2AA-Conformance) for the core Spotlight code. Please be aware that your accessibility compliance may vary for your local implementation, depending upon:
-* How you choose to customize your instance of Spotlight
-* The accessibility compliance of your local integrations, e.g. if you have a custom viewer for digitized content, etc.
-* How attentive you are to enforcing accessibility requirements for each published exhibit, such as alternative text, good heading and link hygiene, embedded content (e.g. YouTube embeds), etc.  
+
+Spotlight strives to meet WCAG 2.0 Level AA guidelines in its core codebase. However, overall accessibility depends on how Spotlight is implemented and how exhibit content is created.
+
+Accessibility may vary based on:
+* Local customizations to the Spotlight application
+* The accessibility of integrated systems (such as image viewers or media players)
+* How exhibit content is authored and maintained
+
+To create accessible exhibits, content creators should:
+* Use clear and consistent heading structures
+* Provide alternative text or captions for images
+* Use descriptive link text
+* Ensure embedded media (e.g., video, audio) is accessible
+
+We recommend testing exhibits using tools such as WAVE or other accessibility checkers, and reviewing content regularly to maintain accessibility over time.
 
 ## Spotlight Functional Overview
 
