@@ -10,16 +10,17 @@
 - [[Installation|Installation]]
 - [[User Roles|User roles]]
 - [[Blacklight|Blacklight]]
-- [[Common Workflows for Adding Items to Spotlight|Common-Workflows-for-Adding-Items-to-Spotlight]]
-- [[Page Widgets|Page-widgets]]
 - [[Resource Scenarios|Resource-Scenarios]]
+- [[Page Widgets|Page-widgets]]
 - [[Image Sizes|Image-Sizes]]
-- [[Queueing Backends|Queueing-backends]]
 - [[Creating a Theme|Creating a theme]]
-- [[Configure S3 Data Storage|Configure S3 data storage]]
 - [[Translations and Internationalization|Translations]]
+- [[Queueing Backends|Queueing-backends]]
+- [[Configure S3 Data Storage|Configure S3 data storage]]
 - [[Adding New Navigation Menu Items|Adding new navigation menu items]]
+- [[Common Workflows for Adding Items to Spotlight|Common-Workflows-for-Adding-Items-to-Spotlight]]
 - [[Stanford Case Study|https://github.com/projectblacklight/spotlight/wiki/Case-Study:-exhibits.stanford.edu]]
+
 
 **Building an Exhibit** - for Creators
 - [[Your First Spotlight Exhibit: A Quick Start Guide|Your-First-Spotlight-Exhibit:-A-Quick-Start-Guide]]
