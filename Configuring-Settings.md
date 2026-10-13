@@ -60,7 +60,7 @@ Your site's export configurations determine what is included in the export. Expo
 4. Pages, including about pages, feature pages, the home page, browse/saved searches, and browse groups
 5. Item data, including any files uploaded as items, related Solr document metadata, and assigned tags
 
-By default, all export configurations options are enabled by default except for the item data. Custom export configurations must be added by a developer to `config/initializers/spotlight_initializer.rb`.
+By default, all export configurations options are enabled except for the item data. Custom export configurations must be added by a developer to `config/initializers/spotlight_initializer.rb`.
 
 When item data and/or attachments are exported, the JSON file will include binary data for those files. However, this data will not always sync properly when uploaded to a new exhibit. If item data is included, this export should not be imported into a new exhibit, as this data is exhibit-specific and not portable. If attachment data is included, this export may be imported into a new exhibit, but proceed with caution and maintain backup copies of the original attachments.
 
