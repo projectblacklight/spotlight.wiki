@@ -45,17 +45,24 @@ For more information about general strategy and considerations for making your e
 
 ### Import data
 
-Please refer to this [Github ticket](https://github.com/projectblacklight/spotlight/issues/3641) for the current state of export and import before attempting to use it.
+This tab enables you to specify an exhibit JSON file (produced via a Spotlight exhibit's **Export data** action) to use as source data for the current exhibit. This action will import any data that was previously exported from an exhibit.
 
-This tab enables you to specify an exhibit JSON file (produced via a Spotlight exhibit's **Export data** action) to use as source data for current exhibit. This action will import all data that was previously exported from an exhibit, including administration and curation settings, browse categories, and curated page content.
-
-You could use this action, for example, to initially populate a fresh exhibit that is based on an existing exhibit, and then customize and add new content to the fresh exhibit. If you have used **Export data** to save backups or snapshots of an exhibit, you could also use this action to restore that exhibit to a previous state.
+You could use this action, for example, to initially populate a fresh exhibit that is based on the configuration settings of an existing exhibit and then add new content to the fresh exhibit. If you have used **Export data** to save backups or snapshots of an exhibit, you could also use this action to restore that exhibit to a previous state.
 
 ### Export data
 
-Please refer to this [Github ticket](https://github.com/projectblacklight/spotlight/issues/3641) for the current state of export and import before attempting to use it.
+The "Export data" tab enables you to save your current exhibit data as a JSON file. This human-readable file can be used as a backup of the exhibit data or as the starting point of a new exhibit (e.g., used as the source file in the **Import data** action).
 
-The "Export data" tab enables you to save your current exhibit data, including the administration and curation settings, browse category definitions, and curated page content, to a JSON file. This human-readable file could be used as a backup or snapshot of the exhibit data, or as the starting point of a new exhibit (e.g., used as the source file in the **Import data** action in the new exhibit).
+Your site's export configurations determine what is included in the export. Export configuration options include:
+1. Attachments, i.e. non-item uploaded files
+2. Metadata/search configurations, including custom fields and any Blacklight configurations
+3. General configurations, including title, subtitle, description, contact emails, languages, main menu customizations, and translations
+4. Pages, including about pages, feature pages, the home page, browse/saved searches, and browse groups
+5. Item data, including any files uploaded as items, related Solr document metadata, and assigned tags
+
+By default, all export configurations options are enabled by default except for the item data. Custom export configurations must be added by a developer to `config/initializers/spotlight_initializer.rb`.
+
+When item data and/or attachments are exported, the JSON file will include binary data for those files. However, this data will not always sync properly when uploaded to a new exhibit. If item data is included, this export should not be imported into a new exhibit, as this data is exhibit-specific and not portable. If attachment data is included, this export may be imported into a new exhibit, but proceed with caution and maintain backup copies of the original attachments.
 
 ### Delete exhibit
 
